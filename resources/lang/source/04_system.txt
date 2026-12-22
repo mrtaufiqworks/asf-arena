@@ -1,0 +1,283 @@
+state.available|Ada|Available
+state.injured|Cedera|Injured
+state.on_bench|Simpanan|On bench
+state.on_field|Di padang|On field
+state.sent_off|Dibuang padang|Sent off
+state.substituted_out|Diganti keluar|Substituted out
+state.unavailable|Tidak layak/hadir|Unavailable
+stage.group|Peringkat kumpulan|Group stage
+stage.qf|Suku akhir|Quarter-final
+stage.sf|Separuh akhir|Semi-final
+stage.third|Tempat ketiga|Third place
+stage.final|Akhir|Final
+class.alumni|Alumni|Alumni
+class.import|Import|Import
+via.label|Didaftar melalui|Registered via
+via.captain|Kapten|Captain
+via.invite|Pautan jemputan|Invitation link
+via.admin|Admin|Admin
+via.self|Pemain sendiri|Player
+via.amendment|Pindaan|Amendment
+via.auto_captain|Automatik (kapten)|Automatic (captain)
+doc.photo|Gambar pasport|Passport photo
+doc.mykad_copy|Salinan MyKad|MyKad copy
+doc.spm_cert|Sijil SPM|SPM certificate
+doc.payment_evidence|Bukti bayaran|Payment evidence
+doc.captain_photo|Gambar kapten|Captain photo
+doc.evidence|Bukti|Evidence
+sub.normal|Biasa|Normal
+sub.injury|Cedera|Injury
+sub.fill|Isi kekosongan|Fill vacancy
+sub.cannot_replace_sent_off|Pemain yang dibuang padang tidak boleh diganti.|A sent-off player cannot be replaced.
+sub.duplicate_player|Pemain yang sama dipilih lebih daripada sekali.|The same player was selected more than once.
+sub.fill_late_arrivals_only|Isi kekosongan hanya untuk pemain yang lewat tiba dan belum bermain.|Vacancies can only be filled by late arrivals who have not played.
+sub.fill_no_out|Isi kekosongan tidak melibatkan pemain keluar.|Filling a vacancy does not involve a player going off.
+sub.first_half_locked|Pemain digantung untuk separuh masa pertama.|Player is suspended for the first half.
+sub.injury_reason_required|Sebab kecederaan diperlukan.|An injury reason is required.
+sub.no_vacancy|Tiada kekosongan untuk diisi.|There is no vacancy to fill.
+sub.out_not_on_field|Pemain keluar tiada di padang.|The outgoing player is not on the field.
+sub.player_other_team|Pemain milik pasukan lain.|Player belongs to the other team.
+sub.quota_exhausted|Peluang penggantian biasa telah habis (:n).|Normal substitution opportunities are used up (:n).
+sub.revert_has_events|Penggantian tidak boleh dibatalkan kerana pemain terlibat dalam peristiwa selepasnya.|The substitution cannot be reverted because the player is involved in later events.
+sub.revert_latest_only|Hanya penggantian terkini boleh dibatalkan.|Only the latest substitution can be reverted.
+sub.too_many_on_field|Terlalu ramai pemain di padang.|Too many players on the field.
+sub.in_not_on_bench|Pemain masuk mesti pemain simpanan yang layak.|The incoming player must be an eligible substitute.
+sub.no_reentry|Pemain yang telah diganti keluar tidak boleh masuk semula.|A substituted player cannot re-enter.
+sub.sent_off|Pemain telah dibuang padang.|Player has been sent off.
+susp.matches|Penggantungan perlawanan|Match suspension
+susp.first_half|Penggantungan separuh masa pertama|First-half suspension
+susp.suspension|Penggantungan|Suspension
+susp.fine|Denda|Fine
+susp.point_deduction|Potongan mata|Point deduction
+susp.disqualify|Pembatalan kelayakan|Disqualification
+susp.blacklist|Senarai hitam|Blacklist
+susp_src.yellow_accum|Kad kuning berturut-turut|Consecutive yellow cards
+susp_src.second_yellow|Kad kuning kedua|Second yellow
+susp_src.direct_red|Kad merah terus|Direct red
+susp_src.admin|Keputusan Admin|Admin decision
+incident.fighting|Pergaduhan|Fighting
+incident.impersonation|Penyamaran identiti|Impersonation
+incident.unauthorized_participation|Penyertaan tanpa kebenaran|Unauthorised participation
+incident.rule_violation|Pelanggaran peraturan|Rule violation
+incident.abandonment|Perlawanan terbengkalai|Abandonment
+module.registration|Pendaftaran|Registration
+module.checkin|Daftar masuk|Check-in
+module.live|Skor langsung|Live scores
+module.protests|Bantahan|Protests
+module.appeals|Rayuan|Appeals
+module.certificates|Sijil|Certificates
+module.push|Notifikasi telefon|Push notifications
+window.amendment|Tempoh pindaan|Amendment window
+window.closed_|Tempoh ditutup.|Window closed.
+window.closed_player|Tempoh pendaftaran pemain telah ditutup.|The player registration window is closed.
+window.closed_team|Tempoh pendaftaran pasukan telah ditutup.|The team registration window is closed.
+window.closed_final_squad|Tempoh pengesahan skuad akhir telah ditutup.|The final squad window is closed.
+window.closed_amendment|Tempoh pindaan telah ditutup.|The amendment window is closed.
+window.end_before_start|Tarikh tamat mesti selepas tarikh mula.|The end must be after the start.
+window.final_squad|Pengesahan skuad akhir|Final squad confirmation
+window.player|Pendaftaran pemain|Player registration
+window.team|Pendaftaran pasukan|Team registration
+window.balance|Tarikh akhir baki bayaran|Balance payment deadline
+status.active|Aktif|Active
+status.abandoned|Terbengkalai|Abandoned
+status.approved|Diluluskan|Approved
+status.archived|Diarkibkan|Archived
+status.awaiting_lineup|Menunggu kesebelasan|Awaiting line-up
+status.awaiting_result|Menunggu keputusan|Awaiting result
+status.balance|Baki|Balance
+status.cancelled|Dibatalkan|Cancelled
+status.captain_confirmed|Disahkan kapten|Captain confirmed
+status.closed|Ditutup|Closed
+status.committed|Disahkan|Committed
+status.confirmed|Disahkan|Confirmed
+status.created|Dicipta|Created
+status.decided|Ditentukan|Decided
+status.deposit|Deposit|Deposit
+status.disputed|Dipertikai|Disputed
+status.disqualified|Dibatalkan kelayakan|Disqualified
+status.done|Selesai|Done
+status.draft|Draf|Draft
+status.eligible|Layak|Eligible
+status.failed|Gagal|Failed
+status.finalized|Muktamad|Finalized
+status.first_half|Separuh masa pertama|First half
+status.full|Penuh|Full
+status.full_time|Tamat|Full time
+status.half_time|Rehat|Half time
+status.in_progress|Sedang berjalan|In progress
+status.ineligible|Tidak layak|Ineligible
+status.interrupted|Diganggu|Interrupted
+status.invited|Dijemput|Invited
+status.live|Langsung|Live
+status.locked|Dikunci|Locked
+status.not_started|Belum bermula|Not started
+status.open|Terbuka|Open
+status.outstanding|Tertunggak|Outstanding
+status.overturned|Dibatalkan|Overturned
+status.paid|Dibayar|Paid
+status.penalty_shootout|Sepakan penalti|Penalty shoot-out
+status.pending|Menunggu|Pending
+status.pending_approval|Menunggu kelulusan|Pending approval
+status.pending_payment|Menunggu bayaran|Pending payment
+status.pending_sync|Menunggu penyegerakan|Pending sync
+status.pending_verification|Menunggu pengesahan e-mel|Pending email verification
+status.postponed|Ditangguhkan|Postponed
+status.preparation|Persediaan|Preparation
+status.processed|Diproses|Processed
+status.pruned|Dipangkas|Pruned
+status.published|Diterbitkan|Published
+status.purged|Dipadam|Purged
+status.ready|Sedia|Ready
+status.recalculated|Dikira semula|Recalculated
+status.rejected|Ditolak|Rejected
+status.removed|Dikeluarkan|Removed
+status.revoked|Ditarik balik|Revoked
+status.running|Berjalan|Running
+status.scheduled|Dijadualkan|Scheduled
+status.second_half|Separuh masa kedua|Second half
+status.sent|Dihantar|Sent
+status.sent_off|Dibuang padang|Sent off
+status.served|Telah dijalani|Served
+status.submitted|Dihantar|Submitted
+status.superseded|Digantikan|Superseded
+status.suspended|Digantung|Suspended
+status.synced|Disegerakkan|Synced
+status.under_review|Dalam semakan|Under review
+status.unscheduled|Belum dijadualkan|Unscheduled
+status.upheld|Diterima|Upheld
+status.verified|Disahkan|Verified
+status.voided|Dibatalkan|Voided
+status.waitlisted|Senarai menunggu|Waitlisted
+status.waived|Dikecualikan|Waived
+status.walkover|Walkover|Walkover
+status.withdrawn|Menarik diri|Withdrawn
+status.attention|Perlu perhatian|Needs attention
+status.ok|OK|OK
+status.issued|Dikeluarkan|Issued
+status.expired|Tamat tempoh|Expired
+status.used|Telah digunakan|Used
+status.deleted|Dipadam|Deleted
+sys.accent|Warna aksen|Accent colour
+sys.attempts|Cubaan|Attempts
+sys.audit|Log audit|Audit log
+sys.audit_total|:n rekod|:n records
+sys.backup_failed|Sandaran gagal. Semak log sistem.|Backup failed. Check the system log.
+sys.backup_help|Sandaran pangkalan data disulitkan (AES-256-GCM). Kunci tidak disertakan dalam fail sandaran.|Encrypted database backups (AES-256-GCM). Keys are never included in backup files.
+sys.backup_now|Buat sandaran sekarang|Back up now
+sys.backup_ok|Sandaran berjaya dibuat dan disahkan.|Backup created and verified.
+sys.backup_retention|Simpan sandaran (hari)|Keep backups (days)
+sys.backups|Sandaran|Backups
+sys.banner|Sepanduk laman utama|Home page banner
+sys.branding|Jenama|Branding
+sys.branding_help|PNG/JPG sahaja. Fail diproses semula dan metadata dibuang.|PNG/JPG only. Files are re-encoded and metadata removed.
+sys.chain_broken|Rantaian audit terputus pada rekod #:id — kemungkinan pengubahsuaian.|Audit chain broken at record #:id — possible tampering.
+sys.chain_ok|Rantaian audit sah (:n rekod disemak).|Audit chain valid (:n records checked).
+sys.check|Semakan|Check
+sys.consent_version|Versi teks persetujuan|Consent text version
+sys.delivery_queue|Barisan e-mel & notifikasi|Email & notification queue
+sys.environment|Persekitaran|Environment
+sys.error|Ralat|Error
+sys.google|Integrasi Google (Sheets & Drive)|Google integration (Sheets & Drive)
+sys.google_connect|Sambung akaun Google|Connect Google account
+sys.google_connected|Disambungkan (:at)|Connected (:at)
+sys.google_init_failed|Sambungan Google gagal. Semak tetapan klien OAuth.|Google connection failed. Check the OAuth client settings.
+sys.google_not_connected|Belum disambungkan — data sulit disimpan dalam peti besi tempatan bersulit.|Not connected — private data is kept in the encrypted local vault.
+sys.google_ok|Akaun Google disambungkan.|Google account connected.
+sys.health|Kesihatan sistem|System health
+sys.health_summary|:bad ralat, :warn amaran|:bad errors, :warn warnings
+sys.integration_queue|Barisan integrasi (Peti besi/Drive)|Integration queue (Vault/Drive)
+sys.invite_ttl|Tempoh sah jemputan (jam)|Invitation validity (hours)
+sys.job_runs|Larian tugas berjadual|Scheduled job runs
+sys.jobs|Tugas & barisan|Jobs & queues
+sys.lock_minutes|Tempoh kunci (minit)|Lock duration (minutes)
+sys.login_attempts|Had cubaan log masuk|Login attempt limit
+sys.logo|Logo|Logo
+sys.maintenance|Mod penyelenggaraan|Maintenance mode
+sys.maintenance_help|Laman awam dan portal ditutup sementara; Admin masih boleh log masuk.|Public site and portals are closed temporarily; Admins can still sign in.
+sys.modules|Modul|Modules
+sys.no_backups|Tiada sandaran.|No backups.
+sys.no_runs|Tiada larian.|No runs.
+sys.operations|Operasi|Operations
+sys.payment_qr|Kod QR bayaran (DuitNow)|Payment QR code (DuitNow)
+sys.primary|Warna utama|Primary colour
+sys.probe|Uji sambungan luaran|Probe external connections
+sys.queue_empty|Barisan kosong.|Queue empty.
+sys.restore_help|Pemulihan dilakukan melalui baris perintah (scripts/restore.php) untuk mengelakkan kehilangan data secara tidak sengaja. Rujuk panduan pentadbir.|Restores are performed from the command line (scripts/restore.php) to avoid accidental data loss. See the admin guide.
+sys.retention|Tempoh simpanan data|Data retention
+sys.retention_docs|Dokumen (hari selepas edisi)|Documents (days after edition)
+sys.retention_private|Data peribadi (hari selepas edisi)|Personal data (days after edition)
+sys.retry|Cuba semula|Retry
+sys.run_now|Jalankan sekarang|Run now
+sys.security|Keselamatan|Security
+sys.settings|Tetapan|Settings
+sys.testing_reset|Set semula data Ujian|Reset Testing data
+sys.testing_reset_help|Memadam semua data operasi dalam persekitaran Ujian sahaja. Taip "RESET TESTING" untuk mengesahkan.|Deletes all operational data in the Testing environment only. Type "RESET TESTING" to confirm.
+sys.testing_reset_ok|Data Ujian telah diset semula.|Testing data has been reset.
+sys.verify_chain|Sahkan rantaian audit|Verify audit chain
+team.approve|Luluskan pasukan|Approve team
+team.approve_confirm|Luluskan pasukan ini dan peruntukkan slot?|Approve this team and allocate a slot?
+team.away_colour|Warna jersi kedua|Away kit colour
+team.away_kit|Jersi kedua|Away kit
+team.cancel|Batalkan|Cancel
+team.captain|Kapten|Captain
+team.captain_blacklisted|Kapten disenarai hitam.|The captain is blacklisted.
+team.captain_change|Tukar kapten|Change captain
+team.captain_change_help|Kapten baharu mesti pemain alumni yang berdaftar dalam skuad dan mempunyai akaun yang diluluskan. Admin akan menyemak permohonan.|The new captain must be a registered alumni player in the squad with an approved account. An Admin will review the request.
+team.captain_change_sent|Permohonan tukar kapten dihantar.|Captain change request sent.
+team.captain_has_team|Kapten ini sudah mempunyai pasukan dalam edisi ini.|This captain already has a team in this edition.
+team.captain_identity_missing|Profil pemain kapten belum lengkap.|The captain's player profile is incomplete.
+team.captain_player|Kapten juga pemain|Captain is also a player
+team.captain_player_help|Kapten didaftarkan secara automatik sebagai pemain alumni dan mesti melengkapkan profil pemain.|The captain is automatically registered as an alumni player and must complete the player profile.
+team.captain_wrong_year|Tahun lahir kapten mesti :year untuk kategori ini.|The captain's birth year must be :year for this category.
+team.change_logo|Tukar logo|Change logo
+team.colours_locked|Warna jersi dikunci selepas kelulusan; hubungi Admin untuk perubahan.|Kit colours are locked after approval; contact an Admin to change them.
+team.declare_no_withdrawal|Saya faham bahawa deposit tidak dikembalikan jika pasukan menarik diri.|I understand the deposit is not refunded if the team withdraws.
+team.declare_payment|Saya mengesahkan bukti bayaran adalah tulen.|I confirm the payment evidence is genuine.
+team.declare_rules|Saya telah membaca dan bersetuju dengan peraturan kejohanan.|I have read and agree to the tournament rules.
+team.deposit_unverified|Deposit belum disahkan.|Deposit not verified.
+team.details|Butiran pasukan|Team details
+team.disqualify|Batalkan kelayakan pasukan|Disqualify team
+team.forfeit_warning|Bayaran yang tidak dijelaskan sebelum tarikh akhir boleh menyebabkan slot dibatalkan.|Payments not completed by the deadline may result in the slot being cancelled.
+team.home_colour|Warna jersi utama|Home kit colour
+team.home_kit|Jersi utama|Home kit
+team.logo|Logo pasukan|Team logo
+team.manager_name|Nama pengurus|Manager name
+team.manager_phone|Telefon pengurus|Manager phone
+team.manual_evidence_help|Lampirkan bukti bayaran atau borang yang diterima secara fizikal.|Attach payment evidence or forms received in person.
+team.manual_help|Untuk pendaftaran yang diterima di luar talian. Direkodkan dalam log audit.|For registrations received offline. Recorded in the audit log.
+team.manual_register|Daftar pasukan secara manual|Register team manually
+team.name|Nama pasukan|Team name
+team.name_locked_help|Nama pasukan dikunci selepas kelulusan.|The team name is locked after approval.
+team.new_captain|Kapten baharu|New captain
+team.new_captain_email|E-mel akaun kapten baharu|New captain's account email
+team.new_captain_must_be_alumni_player|Kapten baharu mesti pemain alumni yang diluluskan dalam skuad.|The new captain must be an approved alumni player in the squad.
+team.no_category_for_year|Tiada kategori untuk tahun lahir anda dalam edisi ini.|There is no category for your birth year in this edition.
+team.none|Tiada pasukan.|No teams.
+team.not_active|Pasukan tidak aktif.|The team is not active.
+team.not_approved|Pasukan belum diluluskan.|The team is not approved yet.
+team.not_pending|Pasukan ini tidak menunggu semakan.|This team is not awaiting review.
+team.register|Daftar pasukan|Register team
+team.reopen|Buka semula tempoh untuk pasukan ini|Reopen window for this team
+team.school|Sekolah yang diwakili|School represented
+team.school_already_registered|Sekolah ini sudah mempunyai pasukan dalam kategori ini.|This school already has a team in this category.
+team.school_help|Pasukan mewakili sekolah menengah asal kapten.|The team represents the captain's original secondary school.
+team.school_not_eligible|Sekolah ini tidak layak.|This school is not eligible.
+team.status|Status pasukan|Team status
+team.submit|Hantar pendaftaran pasukan|Submit team registration
+team.submitted|Pendaftaran pasukan dihantar untuk semakan.|Team registration submitted for review.
+team.update|Kemas kini pasukan|Update team
+team.via|Didaftar melalui|Registered via
+team.waitlist_order|Kedudukan senarai menunggu|Waitlist position
+team.withdraw|Tarik diri|Withdraw
+tour.birth_year|Tahun lahir|Birth year
+tour.categories|Kategori|Categories
+tour.champions|Juara|Champions
+tour.dates|Tarikh|Dates
+tour.format|Format|Format
+tour.format_carnival|Peringkat kumpulan (4 kumpulan × 4 pasukan), diikuti kalah mati LEGEND (tempat 1–2), MASTER (tempat 3) dan AMATEUR (tempat 4).|Group stage (4 groups × 4 teams), followed by LEGEND (places 1–2), MASTER (place 3) and AMATEUR (place 4) knockouts.
+tour.matches|Perlawanan|Matches
+tour.max_players|Pemain maksimum|Maximum players
+tour.max_teams|Pasukan maksimum|Maximum teams
+tour.teams|Pasukan|Teams
+tour.venues|Venue|Venues
+tour.windows|Tempoh pendaftaran|Registration windows

@@ -1,0 +1,390 @@
+nav.about|Tentang|About
+nav.account|Akaun saya|My account
+nav.administration|Pentadbiran|Administration
+nav.amendments|Pindaan|Amendments
+nav.announcements|Pengumuman|Announcements
+nav.attendance|Kehadiran|Attendance
+nav.awards|Anugerah|Awards
+nav.bracket|Carta kalah mati|Bracket
+nav.captains|Kapten|Captains
+nav.certificates|Sijil|Certificates
+nav.checkin|Daftar masuk|Check-in
+nav.competition|Pertandingan|Competition
+nav.contact|Hubungi|Contact
+nav.content|Kandungan|Content
+nav.dashboard|Papan pemuka|Dashboard
+nav.data_request|Permohonan data peribadi|Personal data request
+nav.directory|Direktori|Directory
+nav.discipline|Disiplin|Discipline
+nav.editions|Edisi|Editions
+nav.faq|Soalan lazim|FAQ
+nav.hall_of_fame|Dewan kemasyhuran|Hall of fame
+nav.incidents|Insiden|Incidents
+nav.live|Langsung|Live
+nav.login|Log masuk|Sign in
+nav.logout|Log keluar|Sign out
+nav.match_console|Konsol perlawanan|Match console
+nav.matches|Perlawanan|Matches
+nav.more|Lagi|More
+nav.my_matches|Perlawanan saya|My matches
+nav.my_team|Pasukan saya|My team
+nav.notifications|Notifikasi|Notifications
+nav.operations|Operasi|Operations
+nav.overview|Ringkasan|Overview
+nav.past_editions|Edisi lalu|Past editions
+nav.payments|Bayaran|Payments
+nav.players|Pemain|Players
+nav.privacy|Privasi|Privacy
+nav.public_portal|Portal awam|Public portal
+nav.register_team|Daftar pasukan|Register a team
+nav.registration|Pendaftaran|Registration
+nav.reports|Laporan|Reports
+nav.rules|Peraturan|Rules
+nav.sessions|Sesi log masuk|Sign-in sessions
+nav.squad|Skuad|Squad
+nav.standings|Kedudukan|Standings
+nav.stats|Statistik|Statistics
+nav.system|Sistem|System
+nav.teams|Pasukan|Teams
+nav.terms|Terma|Terms
+nav.top_scorers|Penjaring terbanyak|Top scorers
+nav.tournament|Kejohanan|Tournament
+nav.users|Pengguna|Users
+notif.generic|Anda mempunyai notifikasi baharu dalam ASF ARENA.|You have a new notification in ASF ARENA.
+notif.mark_all|Tandakan semua telah dibaca|Mark all as read
+notif.none|Tiada notifikasi.|No notifications.
+otp.invalid|Kod tidak sah atau telah tamat tempoh.|The code is invalid or has expired.
+page.default_about|Maklumat tentang ALL STARS FIESTA akan dikemas kini oleh penganjur.|Information about ALL STARS FIESTA will be updated by the organisers.
+page.default_tournament|Maklumat kejohanan akan dikemas kini oleh penganjur.|Tournament information will be updated by the organisers.
+page.default_rules|Peraturan rasmi kejohanan akan diterbitkan oleh penganjur.|The official tournament rules will be published by the organisers.
+page.default_faq|Soalan lazim akan dikemas kini oleh penganjur.|Frequently asked questions will be updated by the organisers.
+page.default_contact|Maklumat hubungan akan dikemas kini oleh penganjur.|Contact details will be updated by the organisers.
+page.default_privacy|Notis privasi akan diterbitkan oleh penganjur sebelum pendaftaran dibuka.|The privacy notice will be published by the organisers before registration opens.
+page.default_terms|Terma dan syarat akan diterbitkan oleh penganjur.|Terms and conditions will be published by the organisers.
+pay.add_fine|Tambah denda|Add fine
+pay.amount|Jumlah|Amount
+pay.amount_rm|Jumlah (RM)|Amount (RM)
+pay.bank|Pindahan bank|Bank transfer
+pay.qr|DuitNow QR|DuitNow QR
+pay.deadline|Tarikh akhir bayaran: :date|Payment deadline: :date
+pay.deadline_label|Tarikh akhir baki|Balance deadline
+pay.deposit|Deposit|Deposit
+pay.entry|Catatan|Entry
+pay.evidence|Bukti bayaran|Payment evidence
+pay.evidence_help|Muat naik resit atau tangkapan skrin (PDF/JPG/PNG, maksimum 5 MB).|Upload the receipt or screenshot (PDF/JPG/PNG, max 5 MB).
+pay.fee|Yuran penyertaan|Entry fee
+pay.fee_snapshot|Yuran semasa pendaftaran|Fee at registration
+pay.fine_ref|Rujukan denda|Fine reference
+pay.fines|Denda|Fines
+pay.history|Sejarah bayaran|Payment history
+pay.kind|Jenis bayaran|Payment type
+pay.kind_balance|Baki|Balance
+pay.kind_deposit|Deposit|Deposit
+pay.kind_fine|Denda|Fine
+pay.kind_full|Bayaran penuh|Full payment
+pay.kind_protest|Yuran bantahan|Protest fee
+pay.ledger|Lejar|Ledger
+pay.mark_refunded|Tandakan telah dipulangkan|Mark refunded
+pay.method|Kaedah|Method
+pay.no_fines|Tiada denda.|No fines.
+pay.no_refunds|Tiada bayaran balik.|No refunds.
+pay.none|Tiada bayaran.|No payments.
+pay.outstanding|Tertunggak|Outstanding
+pay.paid|Dibayar|Paid
+pay.receipt|Resit|Receipt
+pay.reference|Rujukan transaksi|Transaction reference
+pay.refund_ref|Rujukan bayaran balik|Refund reference
+pay.refunds|Bayaran balik|Refunds
+pay.submit|Hantar bukti bayaran|Submit payment evidence
+pay.title|Bayaran|Payments
+pay.verify|Sahkan bayaran|Verify payment
+pay.verify_confirm|Sahkan penerimaan :amount? Resit akan dijana.|Confirm receipt of :amount? A receipt will be issued.
+pay.waive|Kecualikan|Waive
+payment.already_reviewed|Bayaran ini telah disemak.|This payment has already been reviewed.
+payment.amount_invalid|Jumlah bayaran tidak sah.|Invalid payment amount.
+payment.evidence_required|Bukti bayaran diperlukan.|Payment evidence is required.
+payment.invalid|Bayaran tidak sah.|Invalid payment.
+payment.submitted|Bukti bayaran dihantar untuk pengesahan.|Payment evidence submitted for verification.
+ledger.adjustment|Pelarasan|Adjustment
+ledger.charge_fee|Caj yuran|Fee charge
+ledger.charge_fine|Caj denda|Fine charge
+ledger.charge_protest|Caj yuran bantahan|Protest fee charge
+ledger.payment|Bayaran|Payment
+ledger.refund|Bayaran balik|Refund
+perm.not_applicable|Tidak berkenaan untuk peranan ini.|Not applicable to this role.
+player.access_logged|Akses kepada maklumat peribadi direkodkan dalam log audit.|Access to personal information is recorded in the audit log.
+player.add|Tambah pemain|Add player
+player.already_registered_edition|Pemain ini sudah didaftarkan dalam edisi ini.|This player is already registered in this edition.
+player.blacklisted|Pemain disenarai hitam dan tidak boleh didaftarkan.|The player is blacklisted and cannot be registered.
+player.cannot_remove_captain|Kapten tidak boleh dikeluarkan daripada skuad.|The captain cannot be removed from the squad.
+player.career|Kerjaya ASF|ASF career
+player.complete|Lengkapkan maklumat|Complete details
+player.complete_self|Lengkapkan profil pemain anda.|Complete your player profile.
+player.consents|Persetujuan|Consents
+player.contact|Hubungan|Contact
+player.correct|Betulkan|Correct
+player.declarations|Pengakuan|Declarations
+player.deposit_unverified|Deposit belum disahkan — pemain belum boleh didaftarkan.|Deposit not verified yet — players cannot be registered.
+player.disqualify|Batalkan kelayakan|Disqualify
+player.dob_mismatch|Tarikh lahir tidak sepadan dengan nombor MyKad.|Date of birth does not match the MyKad number.
+player.doc_access_logged|Paparan dokumen direkodkan dalam log audit.|Document views are recorded in the audit log.
+player.documents|Dokumen|Documents
+player.documents_admin_only|Dokumen hanya boleh dilihat oleh Admin yang dibenarkan.|Documents can only be viewed by authorised Admins.
+player.documents_missing|Dokumen wajib belum lengkap.|Required documents are missing.
+player.eligibility|Kelayakan|Eligibility
+player.emergency_name|Nama waris kecemasan|Emergency contact name
+player.emergency_phone|Telefon waris kecemasan|Emergency contact phone
+player.health|Kesihatan|Health
+player.health_notes|Catatan kesihatan|Health notes
+player.health_notes_help|Nyatakan keadaan kesihatan yang perlu diketahui pihak perubatan (sulit).|State any condition medical staff should know about (confidential).
+player.history|Sejarah|History
+player.identity|Identiti|Identity
+player.import_quota|Kuota pemain import (:max) telah penuh.|The import player quota (:max) is full.
+player.ineligible_cannot_approve|Pemain tidak layak tidak boleh diluluskan.|An ineligible player cannot be approved.
+player.jersey_away|Nombor jersi kedua|Away jersey number
+player.jersey_away_taken|Nombor jersi kedua sudah digunakan.|Away jersey number already taken.
+player.jersey_home|Nombor jersi utama|Home jersey number
+player.jersey_home_taken|Nombor jersi utama sudah digunakan.|Home jersey number already taken.
+player.mykad_copy|Salinan MyKad|MyKad copy
+player.name_help|Nama penuh seperti dalam MyKad.|Full name as in MyKad.
+player.no_stats|Tiada statistik.|No statistics.
+player.not_editable|Pendaftaran ini tidak boleh dikemas kini sekarang.|This registration cannot be edited now.
+player.not_pending|Pendaftaran ini tidak menunggu semakan.|This registration is not awaiting review.
+player.original_school|Sekolah asal|Original school
+player.original_school_other|Nama sekolah (jika tiada dalam senarai)|School name (if not listed)
+player.photo|Gambar pasport|Passport photo
+player.playing|Maklumat permainan|Playing details
+player.position_primary|Posisi utama|Primary position
+player.position_secondary|Posisi kedua|Secondary position
+player.private|Maklumat sulit|Private information
+player.private_masked|Maklumat sulit disembunyikan.|Private information hidden.
+player.processing|Diproses|Processing
+player.processing_hint|Maklumat sedang disimpan dengan selamat. Kelulusan dibuka selepas penyegerakan selesai.|Information is being stored securely. Approval opens once synchronisation completes.
+player.reevaluate|Nilai semula|Re-evaluate
+player.reject_correct|Tolak (perlu dibetulkan)|Reject (needs correction)
+player.rejected_because|Ditolak kerana|Rejected because
+player.remove_confirm|Keluarkan pemain ini daripada skuad?|Remove this player from the squad?
+player.removed|Pemain dikeluarkan.|Player removed.
+player.reveal|Papar maklumat sulit|Reveal private information
+player.school_help|Pilih sekolah menengah asal anda.|Choose your original secondary school.
+player.school_not_listed|Sekolah tiada dalam senarai|School not listed
+player.school_other_help|Admin akan menyemak dan memadankan nama sekolah.|An Admin will check and match the school name.
+player.school_spm|Sekolah semasa SPM|School at SPM
+player.spm_cert|Sijil SPM / slip keputusan|SPM certificate / result slip
+player.spm_no|Angka giliran SPM|SPM index number
+player.spm_year|Tahun SPM|SPM year
+player.squad_full|Skuad sudah penuh (maksimum :max).|The squad is full (maximum :max).
+player.squad_locked|Skuad telah dikunci.|The squad is locked.
+player.submitted|Pendaftaran pemain dihantar.|Player registration submitted.
+player.sync|Penyegerakan|Synchronisation
+player.sync_pending|Menunggu penyegerakan|Awaiting synchronisation
+player.team_not_active|Pasukan tidak aktif.|The team is not active.
+player.type|Jenis pemain|Player type
+player.verification|Pengesahan|Verification
+player.verify_approve|Sahkan & luluskan|Verify & approve
+player.wrong_birth_year|Tahun lahir mesti :year untuk kategori ini.|Birth year must be :year for this category.
+policy.below_minimum|Pasukan kurang daripada minimum pemain: perlawanan diganggu untuk keputusan Admin (tiada walkover automatik).|Team below minimum players: match interrupted for an Admin decision (no automatic walkover).
+policy.sudden_death|Sepakan penalti: kematian mengejut jika seri selepas tendangan awal.|Shoot-out: sudden death if level after the initial kicks.
+policy.shootout_eligibility|Penendang penalti: mana-mana pemain skuad perlawanan kecuali yang dibuang padang atau digantung.|Shoot-out takers: any match-squad player except those sent off or suspended.
+policy.fair_play|Pemberat mata permainan adil (kuning, kuning kedua, merah).|Fair-play point weights (yellow, second yellow, red).
+policy.slot_allocation|Peruntukan slot: bayaran disahkan, kemudian mengikut urutan penghantaran.|Slot allocation: verified payment, then submission order.
+policy.third_place|Tempoh perlawanan tempat ketiga.|Third-place match duration.
+policy.walkover_discipline|Walkover tidak dikira untuk menjalani penggantungan.|Walkovers do not count towards serving suspensions.
+privacy.access|Akses kepada data|Access to data
+privacy.active_registration|Data tidak boleh dipadam semasa pendaftaran masih aktif; ia akan dipadam mengikut tempoh simpanan.|Data cannot be deleted while a registration is active; it will be deleted according to the retention period.
+privacy.close|Tutup permohonan|Close request
+privacy.correction|Pembetulan data|Data correction
+privacy.deletion|Pemadaman data|Data deletion
+privacy.details|Butiran permohonan|Request details
+privacy.execute_confirm|Laksanakan pemadaman data peribadi? Tindakan ini tidak boleh diundur.|Execute deletion of personal data? This cannot be undone.
+privacy.execute_deletion|Laksanakan pemadaman|Execute deletion
+privacy.intro|Anda boleh memohon akses, pembetulan atau pemadaman data peribadi anda. Kami akan mengesahkan identiti anda melalui e-mel berdaftar.|You may request access to, correction or deletion of your personal data. We will verify your identity through your registered email.
+privacy.none|Tiada permohonan.|No requests.
+privacy.outcome|Keputusan / catatan|Outcome / note
+privacy.request_received|Permohonan diterima. Kami akan menghubungi anda melalui e-mel berdaftar.|Request received. We will contact you through your registered email.
+privacy.retention_summary|Dokumen dipadam :doc hari selepas edisi; data peribadi dipadam :priv hari selepas edisi.|Documents are deleted :doc days after the edition; personal data :priv days after the edition.
+privacy.type|Jenis permohonan|Request type
+privacy.verify_first|Sila sahkan e-mel anda dengan kod yang dihantar.|Please verify your email with the code sent.
+protest.already_submitted|Bantahan untuk perlawanan ini sudah dihantar.|A protest for this match has already been submitted.
+protest.awaiting_fee|Menunggu pengesahan yuran bantahan|Awaiting protest fee verification
+protest.closed|Ditutup|Closed
+protest.deadline_passed|Tempoh bantahan (:min minit selepas perlawanan) telah tamat.|The protest window (:min minutes after the match) has closed.
+protest.evidence|Bukti|Evidence
+protest.fee|Yuran bantahan|Protest fee
+protest.fee_evidence|Bukti bayaran yuran bantahan|Protest fee payment evidence
+protest.help|Yuran bantahan :fee dipulangkan jika bantahan diterima. Bantahan mesti dihantar dalam masa 1 jam selepas perlawanan tamat.|The :fee protest fee is refunded if the protest is upheld. Protests must be filed within 1 hour after the match ends.
+protest.match_not_completed|Perlawanan belum tamat.|The match has not ended.
+protest.none|Tiada bantahan.|No protests.
+protest.not_reviewable|Bantahan ini tidak boleh disemak sekarang.|This protest cannot be reviewed now.
+protest.reason|Alasan bantahan|Grounds of protest
+protest.submit|Hantar bantahan|Submit protest
+protest.submitted|Bantahan dihantar.|Protest submitted.
+protest.title|Bantahan|Protests
+protest.video|Video bukti|Video evidence
+protest.video_help|MP4, maksimum 50 MB.|MP4, max 50 MB.
+push.invalid|Langganan notifikasi tidak sah.|Invalid notification subscription.
+reg.create_account|Cipta akaun kapten|Create a captain account
+reg.how|Cara mendaftar|How to register
+reg.no_edition|Pendaftaran belum dibuka.|Registration is not open yet.
+reg.non_refundable|Deposit tidak dikembalikan selepas dibayar.|The deposit is non-refundable once paid.
+reg.remaining|:n slot berbaki|:n slots left
+reg.slots|Slot|Slots
+reg.step1|Kapten mencipta akaun dan mengesahkan e-mel.|The captain creates an account and verifies the email.
+reg.step2|Admin meluluskan akaun kapten.|An Admin approves the captain account.
+reg.step3|Bayar deposit (:fee) dan muat naik bukti; kemudian daftar pasukan.|Pay the deposit (:fee) and upload the evidence; then register the team.
+reg.step4|Daftar 11–25 pemain (sendiri atau melalui pautan jemputan).|Register 11–25 players (yourself or via invitation links).
+reg.step5|Jelaskan baki dan sahkan skuad sebelum tarikh akhir.|Pay the balance and confirm the squad before the deadline.
+reg.window|Dibuka: :from – :to|Open: :from – :to
+report.restricted_note|Laporan bertanda kunci mengandungi maklumat hubungan dan hanya untuk kegunaan rasmi. Muat turun direkodkan.|Reports marked with a lock contain contact details and are for official use only. Downloads are logged.
+report.team_sheet|Senarai pasukan|Team sheet
+report.teams|Pasukan|Teams
+report.captains|Kapten|Captains
+report.players|Pemain|Players
+report.alumni|Pemain alumni|Alumni players
+report.imports|Pemain import|Import players
+report.payments_deposit|Bayaran deposit|Deposit payments
+report.payments_full|Bayaran penuh|Full payments
+report.outstanding|Bayaran tertunggak|Outstanding payments
+report.attendance|Kehadiran|Attendance
+report.first_eleven|Kesebelasan utama|Starting line-ups
+report.substitutions|Penggantian|Substitutions
+report.discipline|Disiplin|Discipline
+report.suspensions|Penggantungan|Suspensions
+report.standings|Kedudukan|Standings
+report.fixtures|Jadual perlawanan|Fixtures
+report.results|Keputusan|Results
+report.player_stats|Statistik pemain|Player statistics
+report.awards|Anugerah|Awards
+report.overall|Laporan keseluruhan|Overall report
+report.audit|Log audit|Audit log
+report.contacts_restricted|Senarai hubungan (terhad)|Contact list (restricted)
+result.already_answered|Anda telah menjawab untuk versi keputusan ini.|You have already responded to this result version.
+result.awaiting_captains|Menunggu pengesahan kedua-dua kapten.|Awaiting confirmation from both captains.
+result.confirm|Sahkan keputusan|Confirm result
+result.confirm_prompt|Sahkan bahawa skor dan peristiwa perlawanan adalah betul?|Confirm the score and match events are correct?
+result.confirmations|Pengesahan|Confirmations
+result.confirmed|Keputusan disahkan.|Result confirmed.
+result.dispute|Pertikai|Dispute
+result.dispute_admin_only|Keputusan yang dipertikaikan hanya boleh dimuktamadkan oleh Admin.|A disputed result can only be finalized by an Admin.
+result.dispute_reason|Nyatakan apa yang tidak betul.|State what is incorrect.
+result.disputed|Keputusan dipertikaikan; Admin akan menyemak.|Result disputed; an Admin will review.
+result.knockout_needs_winner|Perlawanan kalah mati memerlukan pemenang.|A knockout match needs a winner.
+result.none|Tiada keputusan.|No result.
+result.not_ready|Keputusan belum sedia untuk disahkan.|The result is not ready for confirmation.
+result.title|Keputusan|Result
+result.normal|Biasa|Normal
+result.shootout|Sepakan penalti|Penalty shoot-out
+result.walkover|Walkover|Walkover
+result.both_absent|Kedua-dua tidak hadir|Both absent
+result.admin_decision|Keputusan Admin|Admin decision
+retention.held|Ditahan (pegangan undang-undang/kes)|Held (legal/case hold)
+retention.hold|Tahan daripada pemadaman|Hold from deletion
+retention.release|Lepaskan tahanan|Release hold
+role.admin|Admin|Admin
+role.captain|Kapten|Captain
+role.marshal|Marshal|Marshal
+role.super_admin|Super Admin|Super Admin
+role.public|Awam|Public
+rule.half_minutes|Minit setiap separuh masa|Minutes per half
+rule.shootout_kicks|Tendangan penalti|Shoot-out kicks
+rule.sudden_death|Kematian mengejut|Sudden death
+rule.walkovers_discipline|Walkover dikira untuk menjalani penggantungan|Walkovers count towards serving suspensions
+rule.fp_yellow|Mata: kad kuning|Points: yellow card
+rule.fp_second_yellow|Mata: kad kuning kedua|Points: second yellow
+rule.fp_direct_red|Mata: kad merah terus|Points: direct red
+rule.fp_yellow_then_direct_red|Mata: kuning kemudian merah terus|Points: yellow then direct red
+rule.squad_min|Saiz skuad minimum|Minimum squad size
+rule.squad_max|Saiz skuad maksimum|Maximum squad size
+rule.import_max|Maksimum pemain import|Maximum import players
+rule.lineup_min|Kesebelasan utama minimum|Minimum line-up
+rule.lineup_max|Kesebelasan utama maksimum|Maximum line-up
+rule.normal_sub_opportunities|Peluang penggantian biasa|Normal substitution opportunities
+rule.walkover_grace_minutes|Tempoh tunggu walkover (minit)|Walkover grace (minutes)
+rule.checkin_radius_m|Radius daftar masuk (m)|Check-in radius (m)
+rules.all_categories|Semua kategori|All categories
+rules.change_note|Sebab perubahan|Reason for change
+rules.defaults_only|Menggunakan nilai lalai.|Using default values.
+rules.history|Sejarah versi peraturan|Rule version history
+rules.inconsistent|Nilai peraturan tidak konsisten (contoh: minimum melebihi maksimum).|Rule values are inconsistent (e.g. minimum above maximum).
+rules.invalid_json|Format padanan kalah mati tidak sah.|Invalid knockout pairing format.
+rules.knockout|Struktur kalah mati|Knockout structure
+rules.save_version|Simpan sebagai versi baharu|Save as new version
+rules.scope|Skop|Scope
+rules.title|Peraturan pertandingan|Competition rules
+rules.versioned_help|Setiap perubahan disimpan sebagai versi baharu dengan sebab. Perlawanan yang telah dimuktamadkan tidak terjejas.|Every change is saved as a new version with a reason. Finalized matches are not affected.
+schedule.field_overlap|Padang sudah digunakan pada masa tersebut.|The field is already in use at that time.
+schedule.team_overlap|Pasukan sudah mempunyai perlawanan pada masa tersebut.|The team already has a match at that time.
+schedule.marshal_overlap_warning|Amaran: Marshal ini mempunyai perlawanan lain pada masa yang sama.|Warning: this Marshal has another match at the same time.
+school.duplicate|Sekolah atau nama alternatif ini sudah wujud.|This school or alias already exists.
+school.type|Jenis sekolah|School type
+school.unknown|Sekolah tidak dikenali|Unknown school
+scorers.none|Tiada penjaring lagi.|No scorers yet.
+scorers.note|Gol sendiri tidak dikira untuk penjaring.|Own goals are not credited to scorers.
+shootout.already_started|Sepakan penalti sudah bermula.|The shoot-out has already started.
+shootout.decided|Sepakan penalti telah ditentukan.|The shoot-out has been decided.
+shootout.not_in_shootout|Perlawanan tidak dalam sepakan penalti.|The match is not in a shoot-out.
+shootout.not_started|Sepakan penalti belum bermula.|The shoot-out has not started.
+shootout.taker_ineligible|Pemain ini tidak layak menendang penalti.|This player is not eligible to take a kick.
+shootout.wrong_order|Giliran pasukan tidak betul.|Wrong team order.
+squad.approve_lock|Luluskan & kunci skuad|Approve & lock squad
+squad.approve_lock_confirm|Luluskan dan kunci skuad ini? Selepas ini, perubahan memerlukan permohonan pindaan.|Approve and lock this squad? After this, changes require an amendment request.
+squad.approved|Skuad diluluskan dan dikunci.|Squad approved and locked.
+squad.confirm|Sahkan skuad|Confirm squad
+squad.confirm_prompt|Sahkan senarai skuad akhir untuk semakan Admin?|Confirm the final squad list for Admin review?
+squad.confirmed|Skuad disahkan dan dihantar untuk kelulusan.|Squad confirmed and sent for approval.
+squad.empty|Tiada pemain lagi.|No players yet.
+squad.imports|Import|Imports
+squad.issues|Isu yang perlu diselesaikan|Issues to resolve
+squad.min|Minimum|Minimum
+squad.not_confirmed|Belum disahkan|Not confirmed
+squad.not_open|Pendaftaran skuad tidak dibuka.|Squad registration is not open.
+squad.return|Kembalikan kepada kapten|Return to captain
+squad.status|Status skuad|Squad status
+squad.captain_not_ready|Pendaftaran pemain kapten belum lengkap.|The captain's player registration is incomplete.
+squad.jersey_duplicate|Terdapat nombor jersi yang berulang.|There are duplicate jersey numbers.
+squad.too_few|Skuad kurang daripada minimum pemain.|The squad has fewer than the minimum players.
+squad.too_many|Skuad melebihi maksimum pemain.|The squad exceeds the maximum players.
+squad.too_many_imports|Terlalu banyak pemain import.|Too many import players.
+squad.unresolved_players|Masih ada pemain yang belum disahkan atau ditolak.|Some players are still unverified or rejected.
+st.apps|Penampilan|Apps
+st.assists|Bantuan|Assists
+st.drawn|Seri|D
+st.ga|GB|GA
+st.gd|BG|GD
+st.gf|GJ|GF
+st.goals|Gol|Goals
+st.lost|Kalah|L
+st.minutes|Minit|Minutes
+st.own_goals|Gol sendiri|Own goals
+st.played|Main|P
+st.pts|Mata|Pts
+st.red|Merah|Red
+st.starts|Mula|Starts
+st.won|Menang|W
+st.yellow|Kuning|Yellow
+standings.complete|Peringkat kumpulan selesai|Group stage complete
+standings.legend|GJ/GB = gol jaringan/bolos, BG = beza gol|P = played, W = won, D = drawn, L = lost, GF/GA = goals for/against, GD = goal difference
+standings.lots_pending|Kedudukan seri — cabutan undi menunggu|Tied positions — lots pending
+standings.none|Tiada kedudukan lagi.|No standings yet.
+standings.official_note|Kedudukan rasmi berdasarkan keputusan yang dimuktamadkan sahaja.|Official standings use finalized results only.
+standings.provisional_note|Kedudukan sementara termasuk perlawanan yang sedang berlangsung.|Provisional standings include matches in progress.
+standings.show_live|Papar sementara|Show provisional
+standings.show_official|Papar rasmi|Show official
+stats.legend|Statistik dikira daripada perlawanan yang dimuktamadkan.|Statistics are calculated from finalized matches.
+stats.none|Tiada statistik lagi.|No statistics yet.
+stats.official|Rasmi|Official
+stats.provisional|Sementara|Provisional
+teams.none|Tiada pasukan.|No teams.
+home.hub|Semua tentang ALL STARS FIESTA|Everything ALL STARS FIESTA
+team.no_players|Tiada pemain disenaraikan lagi.|No players listed yet.
+home.tba|Akan diumumkan|To be announced
+home.info|Maklumat kejohanan|Tournament info
+home.dates|Tarikh kejohanan|Tournament dates
+home.reg_open|Dibuka|Open
+home.reg_soon|Akan dibuka|Opens soon
+home.reg_closed|Ditutup|Closed
+home.until|hingga :date|until :date
+home.how|Cara mendaftar|How to register
+error.hint_404|Halaman yang anda cari mungkin telah dipindahkan, dipadam atau alamatnya salah taip.|The page you are looking for may have been moved, removed or the address was mistyped.
+error.hint_403|Anda tidak mempunyai kebenaran untuk membuka halaman ini.|You do not have permission to open this page.
+error.hint_generic|Sila cuba sebentar lagi. Jika masalah berterusan, hubungi penganjur.|Please try again shortly. If the problem continues, contact the organiser.

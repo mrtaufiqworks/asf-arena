@@ -1,0 +1,49 @@
+# ASF ARENA — Apache (Namecheap / cPanel LiteSpeed compatible)
+Options -Indexes -MultiViews
+ServerSignature Off
+DirectoryIndex index.php
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  # Force HTTPS (enable once the AutoSSL certificate is active)
+  RewriteCond %{HTTPS} !=on
+  RewriteCond %{HTTP:X-Forwarded-Proto} !=https
+  RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+  # Never serve dotfiles, backups or source-like files
+  RewriteRule (^|/)\. - [F,L]
+  RewriteRule \.(env|ini|log|sql|bak|zip|tar|gz|json\.bak|sh|lock|md|dist)$ - [F,L,NC]
+
+  # Static files are served directly; everything else goes to the front controller
+  RewriteCond %{REQUEST_FILENAME} -f
+  RewriteRule ^(assets|media)/ - [L]
+  RewriteRule ^(manifest\.webmanifest|service-worker\.js|robots\.txt|favicon\.ico)$ - [L]
+  RewriteRule ^ index.php [L,QSA]
+</IfModule>
+
+<IfModule mod_headers.c>
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always unset X-Powered-By
+  <FilesMatch "\.(css|js|svg|png|jpg|jpeg|webp|woff2)$">
+    Header set Cache-Control "public, max-age=2592000, immutable"
+  </FilesMatch>
+  <Files "service-worker.js">
+    Header set Cache-Control "no-cache"
+    Header set Service-Worker-Allowed "/"
+  </Files>
+</IfModule>
+
+<IfModule mod_mime.c>
+  AddType application/manifest+json .webmanifest
+  AddType image/svg+xml .svg
+</IfModule>
+
+# PHP settings (ignored where the host uses MultiPHP INI Editor instead)
+<IfModule mod_php.c>
+  php_flag display_errors Off
+  php_flag expose_php Off
+  php_value upload_max_filesize 12M
+  php_value post_max_size 64M
+  php_flag session.use_strict_mode On
+</IfModule>

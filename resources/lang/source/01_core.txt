@@ -1,0 +1,306 @@
+# key|Bahasa Melayu (Malaysia)|English   — compiled into ms.php / en.php by scripts/build-lang.php
+account.cannot_register|Akaun ini tidak boleh mendaftar pasukan.|This account cannot register a team.
+account.cannot_self|Anda tidak boleh melakukan tindakan ini ke atas akaun anda sendiri.|You cannot perform this action on your own account.
+account.change_password|Tukar kata laluan|Change password
+account.device|Peranti|Device
+account.email_in_use|E-mel ini tidak boleh digunakan. Sila guna e-mel lain atau log masuk.|This email cannot be used. Please use another email or sign in.
+account.enable_mfa|Aktifkan pengesahan dua faktor (MFA)|Enable two-factor authentication (MFA)
+account.enable_push|Aktifkan notifikasi telefon|Enable phone notifications
+account.last_active|Aktif terakhir|Last active
+account.last_login|Log masuk terakhir|Last sign-in
+account.last_super_admin|Super Admin terakhir yang aktif tidak boleh digantung atau diturunkan.|The last active Super Admin cannot be suspended or demoted.
+account.mfa_manual|Tidak dapat imbas? Masukkan kunci ini secara manual dalam aplikasi pengesah:|Can't scan? Enter this key manually in your authenticator app:
+account.mfa_on|MFA aktif pada akaun ini.|MFA is enabled on this account.
+account.mfa_step1|1. Imbas kod QR menggunakan aplikasi pengesah (contoh: Google Authenticator, Microsoft Authenticator).|1. Scan the QR code with an authenticator app (e.g. Google Authenticator, Microsoft Authenticator).
+account.mfa_step2|2. Masukkan kod 6 digit yang dipaparkan untuk mengesahkan.|2. Enter the 6-digit code shown to confirm.
+account.not_pending|Akaun ini tidak menunggu kelulusan.|This account is not awaiting approval.
+account.notifications|Notifikasi|Notifications
+account.profile|Profil|Profile
+account.recovery_codes|Kod pemulihan|Recovery codes
+account.recovery_once|Simpan kod ini di tempat selamat. Setiap kod hanya boleh digunakan sekali dan tidak akan dipaparkan lagi.|Store these codes somewhere safe. Each code can be used once and will not be shown again.
+account.revoke_confirm|Log keluar semua sesi lain?|Sign out all other sessions?
+account.revoke_others|Log keluar sesi lain|Sign out other sessions
+account.signed_in|Log masuk pada|Signed in
+account.captain_approved|Akaun kapten diluluskan.|Captain account approved.
+account.captain_rejected|Akaun kapten ditolak.|Captain account rejected.
+admin.abandon|Batalkan perlawanan (terbengkalai)|Abandon match
+admin.absent_team|Pasukan tidak hadir|Absent team
+admin.apply_decision|Guna pakai keputusan|Apply decision
+admin.approved_players|Pemain diluluskan|Approved players
+admin.approved_teams|Pasukan diluluskan|Approved teams
+admin.attention|Perlu perhatian|Needs attention
+admin.attention_matches|Perlawanan yang perlu perhatian|Matches needing attention
+admin.both_absent|Kedua-dua pasukan tidak hadir|Both teams absent
+admin.by_score|Mengikut jaringan|By score
+admin.captain_check_hint|Semak nama, foto dan sekolah asal kapten sebelum meluluskan.|Check the captain's name, photo and original school before approving.
+admin.decision|Keputusan pentadbir|Admin decision
+admin.decision_confirm|Guna pakai keputusan pentadbir untuk perlawanan ini? Tindakan ini direkodkan dalam log audit.|Apply an admin decision to this match? This action is recorded in the audit log.
+admin.exception|Pengecualian perlawanan|Match exception
+admin.exception_away|Pasukan pelawat|Away team
+admin.exception_home|Pasukan tuan rumah|Home team
+admin.finalize_admin|Muktamadkan (pentadbir)|Finalize (admin)
+admin.live|Sedang berlangsung|Live now
+admin.match_actions|Tindakan perlawanan|Match actions
+admin.no_captains|Tiada kapten menunggu kelulusan.|No captains awaiting approval.
+admin.no_live|Tiada perlawanan sedang berlangsung.|No matches in progress.
+admin.no_players|Tiada pemain.|No players.
+admin.overview|Gambaran keseluruhan|Overview
+admin.pairing|Padanan|Pairing
+admin.pending_n|:n menunggu|:n pending
+admin.players_total|:n pemain|:n players
+admin.privacy_open|Permohonan privasi terbuka|Open privacy requests
+admin.publish|Terbitkan|Publish
+admin.q_amend|Permohonan pindaan|Amendment requests
+admin.q_captains|Kapten menunggu kelulusan|Captains awaiting approval
+admin.q_cases|Bantahan, rayuan & insiden|Protests, appeals & incidents
+admin.q_disputes|Keputusan dipertikaikan|Disputed results
+admin.q_payments|Bayaran untuk disahkan|Payments to verify
+admin.q_players|Pemain untuk disahkan|Players to verify
+admin.q_squads|Skuad menunggu kelulusan|Squads awaiting approval
+admin.q_teams|Pasukan menunggu kelulusan|Teams awaiting approval
+admin.queues|Barisan kerja|Work queues
+admin.referee_report|Laporan pengadil|Referee report
+admin.reopen|Buka semula keputusan|Reopen result
+admin.reopen_confirm|Buka semula keputusan yang telah dimuktamadkan? Kedudukan, statistik dan penggantungan akan dikira semula.|Reopen a finalized result? Standings, statistics and suspensions will be recalculated.
+admin.return_awaiting|Kembalikan kepada menunggu keputusan|Return to awaiting result
+admin.sync_pending|:n rekod menunggu penyegerakan|:n records awaiting synchronisation
+admin.system_alerts|Amaran sistem|System alerts
+admin.unpublish|Nyahterbit|Unpublish
+admin.unscheduled|Belum dijadualkan|Unscheduled
+admin.waitlist_n|:n dalam senarai menunggu|:n on waitlist
+admin.walkover|Walkover|Walkover
+admin.walkover_confirm|Rekod walkover? Pasukan yang hadir menang 3–0. Tindakan ini direkodkan dalam log audit.|Record a walkover? The present team wins 3–0. This action is recorded in the audit log.
+admin.winner_override|Pemenang (jika seri)|Winner (if level)
+amend.add_player|Tambah pemain|Add player
+amend.after_lock|Skuad telah dikunci. Perubahan memerlukan permohonan pindaan yang diluluskan oleh Admin.|The squad is locked. Changes require an amendment request approved by an Admin.
+amend.contact|Maklumat hubungan|Contact details
+amend.contact_encrypted|Maklumat hubungan baharu disulitkan dan hanya dilihat oleh Admin yang dibenarkan.|New contact details are encrypted and only visible to authorised Admins.
+amend.jersey|Nombor jersi|Jersey number
+amend.none|Tiada permohonan pindaan.|No amendment requests.
+amend.position|Posisi|Position
+amend.remove_player|Keluarkan pemain|Remove player
+amend.request|Hantar permohonan pindaan|Submit amendment request
+amend.title|Pindaan skuad|Squad amendments
+amend.type|Jenis pindaan|Amendment type
+amendment.sent|Permohonan pindaan dihantar untuk semakan Admin.|Amendment request sent for Admin review.
+ann.none|Tiada pengumuman.|No announcements.
+appeal.already_pending|Rayuan untuk kes ini sedang disemak.|An appeal for this case is already under review.
+appeal.none|Tiada rayuan.|No appeals.
+appeal.not_appealable|Keputusan ini tidak boleh dirayu.|This decision cannot be appealed.
+appeal.note|Nyatakan alasan rayuan anda dengan jelas.|State the grounds of your appeal clearly.
+appeal.submit|Hantar rayuan|Submit appeal
+appeal.submitted|Rayuan dihantar.|Appeal submitted.
+appeal.title|Rayuan|Appeals
+auth.account_inactive|Akaun ini tidak aktif. Sila hubungi penganjur.|This account is not active. Please contact the organisers.
+auth.check_email|Sila semak e-mel anda untuk pautan pengesahan.|Please check your email for the verification link.
+auth.code|Kod|Code
+auth.create_account|Cipta akaun|Create account
+auth.current_password|Kata laluan semasa|Current password
+auth.failed|E-mel atau kata laluan tidak sah.|Invalid email or password.
+auth.forgot|Lupa kata laluan?|Forgot password?
+auth.forgot_hint|Masukkan e-mel akaun anda. Jika akaun wujud, pautan untuk menetapkan semula kata laluan akan dihantar.|Enter your account email. If the account exists, a password reset link will be sent.
+auth.generic_sent|Jika maklumat itu sepadan dengan akaun, e-mel telah dihantar.|If the details match an account, an email has been sent.
+auth.have_account|Sudah ada akaun? Log masuk|Already have an account? Sign in
+auth.logged_out|Anda telah log keluar.|You have signed out.
+auth.login|Log masuk|Sign in
+auth.mfa|Pengesahan dua faktor|Two-factor authentication
+auth.mfa_expired|Sesi pengesahan tamat. Sila log masuk semula.|The verification session expired. Please sign in again.
+auth.mfa_invalid|Kod tidak sah.|Invalid code.
+auth.mfa_prompt|Masukkan kod 6 digit daripada aplikasi pengesah anda.|Enter the 6-digit code from your authenticator app.
+auth.mfa_recovery_hint|Tiada telefon? Masukkan salah satu kod pemulihan anda.|No phone? Enter one of your recovery codes.
+auth.mfa_required_setup|Admin mesti mengaktifkan MFA sebelum meneruskan.|Admins must enable MFA before continuing.
+auth.new_password|Kata laluan baharu|New password
+auth.password|Kata laluan|Password
+auth.password_confirm|Sahkan kata laluan|Confirm password
+auth.password_rule|Sekurang-kurangnya 12 aksara. Gunakan frasa yang mudah diingat tetapi sukar diteka.|At least 12 characters. Use a phrase that is easy to remember but hard to guess.
+auth.password_updated|Kata laluan dikemas kini. Sesi lain telah dilog keluar.|Password updated. Other sessions have been signed out.
+auth.pending_approval|Akaun anda menunggu kelulusan Admin.|Your account is awaiting Admin approval.
+auth.profile_photo|Gambar profil (wajah jelas)|Profile photo (clear face)
+auth.resend_verification|Hantar semula e-mel pengesahan|Resend verification email
+auth.reset|Tetapkan semula kata laluan|Reset password
+auth.session_expired|Sesi anda telah tamat. Sila log masuk semula.|Your session has expired. Please sign in again.
+auth.set_password|Tetapkan kata laluan|Set password
+auth.sessions_revoked|Sesi lain telah dilog keluar.|Other sessions have been signed out.
+auth.signup|Daftar|Sign up
+auth.signup_captain|Daftar sebagai kapten pasukan|Sign up as team captain
+auth.signup_intro|Hanya kapten pasukan perlu mendaftar akaun. Pemain lain didaftarkan oleh kapten atau melalui pautan jemputan.|Only team captains need an account. Other players are registered by the captain or through an invitation link.
+auth.signup_sent|Pendaftaran diterima. Sila sahkan e-mel anda; akaun akan disemak oleh Admin.|Registration received. Please verify your email; the account will be reviewed by an Admin.
+auth.stepup|Sahkan identiti|Confirm identity
+auth.stepup_hint|Tindakan ini sensitif. Masukkan semula kata laluan (dan kod MFA jika aktif).|This action is sensitive. Re-enter your password (and MFA code if enabled).
+auth.stepup_required|Pengesahan semula diperlukan untuk tindakan ini.|Re-authentication is required for this action.
+auth.throttled|Terlalu banyak percubaan. Sila cuba lagi kemudian.|Too many attempts. Please try again later.
+auth.token_invalid|Pautan tidak sah atau telah tamat tempoh.|The link is invalid or has expired.
+auth.verified|E-mel disahkan.|Email verified.
+auth.verified_pending_approval|E-mel disahkan. Akaun anda kini menunggu kelulusan Admin.|Email verified. Your account is now awaiting Admin approval.
+auth.verify_email_first|Sila sahkan e-mel anda dahulu.|Please verify your email first.
+avail.other_team|Pemain milik pasukan lain.|Player belongs to another team.
+avail.blacklisted|Pemain disenarai hitam.|Player is blacklisted.
+avail.not_checked_in|Belum daftar masuk hari ini.|Not checked in today.
+avail.not_eligible|Tidak layak.|Not eligible.
+avail.squad_not_locked|Skuad belum dikunci.|Squad not locked.
+avail.suspended|Digantung untuk perlawanan ini.|Suspended for this match.
+award.basis|Asas pengiraan|Basis
+award.champion|Juara|Champion
+award.compute|Kira calon|Compute candidates
+award.decide|Tetapkan pemenang|Set winner
+award.decide_help|Jika seri, Admin memilih pemenang dan sebabnya direkodkan.|If tied, an Admin chooses the winner and the reason is recorded.
+award.division|Divisyen|Division
+award.fair_play|Anugerah Permainan Adil|Fair Play Award
+award.fair_play_tie|Seri bagi Anugerah Permainan Adil — keputusan Admin diperlukan.|Fair Play Award is tied — an Admin decision is required.
+award.fp_formula|Mata disiplin: kuning 1, kuning kedua 3, merah terus 4, kuning kemudian merah terus 5 (boleh dikonfigurasi).|Discipline points: yellow 1, second yellow 3, direct red 4, yellow then direct red 5 (configurable).
+award.fp_points|Mata disiplin|Discipline points
+award.gk_conceded|Bolos|Conceded
+award.gk_starts|Perlawanan sebagai penjaga gol|Starts in goal
+award.golden_boot|Kasut Emas|Golden Boot
+award.golden_boot_tie|Seri bagi Kasut Emas — keputusan Admin diperlukan.|Golden Boot is tied — an Admin decision is required.
+award.golden_glove|Sarung Tangan Emas|Golden Glove
+award.incomplete|Data belum lengkap — sesetengah perlawanan belum dimuktamadkan.|Data incomplete — some matches are not finalized.
+award.individual|Anugerah individu|Individual awards
+award.invalid_player|Pemain tidak sah untuk anugerah ini.|Invalid player for this award.
+award.invalid_team|Pasukan tidak sah untuk anugerah ini.|Invalid team for this award.
+award.mvp|Pemain Paling Bernilai (MVP)|Most Valuable Player (MVP)
+award.no_gk|Tiada penjaga gol yang layak.|No eligible goalkeeper.
+award.none_yet|Anugerah belum diumumkan.|Awards not announced yet.
+award.publish|Terbitkan anugerah|Publish awards
+award.published|Anugerah diterbitkan.|Awards published.
+award.records|Rekod|Records
+award.runner_up|Naib juara|Runner-up
+award.third_place|Tempat ketiga|Third place
+award.unpublish|Nyahterbit anugerah|Unpublish awards
+award.unpublished|Anugerah dinyahterbit.|Awards unpublished.
+award.team|Anugerah pasukan|Team award
+award.top_scorer|Penjaring terbanyak|Top scorer
+awards.none|Tiada anugerah.|No awards.
+bracket.away_source|Sumber pasukan pelawat|Away source
+bracket.group_rank|Kumpulan :g · tempat :r|Group :g · #:r
+bracket.home_source|Sumber pasukan tuan rumah|Home source
+bracket.none|Kalah mati belum dijana.|Knockout not generated yet.
+bracket.winner|Pemenang :m|Winner :m
+bracket.loser|Kalah :m|Loser :m
+captain.action_needed|Tindakan diperlukan|Action needed
+captain.confirm_lineup|Sahkan kesebelasan utama perlawanan #:no|Confirm the starting line-up for match #:no
+captain.confirm_result|Sahkan keputusan perlawanan #:no|Confirm the result of match #:no
+captain.hello|Selamat datang, :name|Welcome, :name
+captain.match_actions|Tindakan perlawanan|Match actions
+captain.no_team|Anda belum mendaftarkan pasukan.|You have not registered a team yet.
+captain.photo|Gambar kapten|Captain photo
+captain.progress|Kemajuan pendaftaran|Registration progress
+captain.step_deposit|Deposit disahkan|Deposit verified
+captain.step_full_payment|Bayaran penuh disahkan|Full payment verified
+captain.step_players|Pemain didaftarkan|Players registered
+captain.step_squad|Skuad disahkan & dikunci|Squad confirmed & locked
+captain.step_team|Pasukan diluluskan|Team approved
+captain.upcoming|Perlawanan akan datang|Upcoming matches
+captain.windows|Tarikh penting|Key dates
+cat.add_edit|Tambah / kemas kini kategori|Add / update category
+cat.birth_year_locked|Tahun lahir tidak boleh diubah selepas pendaftaran dibuka.|Birth year cannot be changed after registration opens.
+cat.existing|Kategori sedia ada|Existing categories
+cat.group_count|Bilangan kumpulan|Number of groups
+cat.groups|Kumpulan|Groups
+cat.groups_too_small|Setiap kumpulan memerlukan sekurang-kurangnya 2 pasukan.|Each group needs at least 2 teams.
+cat.new|Kategori baharu|New category
+cat.none|Tiada kategori.|No categories.
+cat.teams_per_group|Pasukan setiap kumpulan|Teams per group
+cert.generate|Jana sijil|Generate certificates
+cert.holder|Pemegang|Holder
+cert.intro|Masukkan nombor MyKad dan e-mel yang didaftarkan. Satu kod pengesahan akan dihantar ke e-mel tersebut.|Enter your MyKad number and registered email. A verification code will be sent to that email.
+cert.invalid|Sijil tidak dijumpai atau tidak sah.|Certificate not found or not valid.
+cert.issued|Dikeluarkan|Issued
+cert.none|Tiada sijil.|No certificates.
+cert.otp|Kod pengesahan|Verification code
+cert.otp_generic|Jika maklumat sepadan, kod pengesahan telah dihantar ke e-mel berdaftar.|If the details match, a verification code has been sent to the registered email.
+cert.publish|Terbitkan sijil|Publish certificates
+cert.publish_confirm|Terbitkan sijil? Pemain akan dapat memuat turun sijil masing-masing.|Publish certificates? Players will be able to download their certificates.
+cert.resend|Hantar semula kod|Resend code
+cert.send_code|Hantar kod|Send code
+cert.title|Sijil|Certificates
+cert.unpublish|Nyahterbit sijil|Unpublish certificates
+cert.valid|Sijil sah|Valid certificate
+cert.verify_title|Pengesahan sijil|Certificate verification
+certificate.published|Sijil diterbitkan.|Certificates published.
+certificate.unpublished|Sijil dinyahterbit.|Certificates unpublished.
+checkin.allow_location|Benarkan lokasi|Allow location
+checkin.already|Sudah daftar masuk|Already checked in
+checkin.already_today|Anda sudah daftar masuk hari ini.|You have already checked in today.
+checkin.checked_in|Hadir|Checked in
+checkin.close_confirm|Tutup sesi daftar masuk ini?|Close this check-in session?
+checkin.closes_at|Tutup pada|Closes at
+checkin.display|Papar QR|Show QR
+checkin.enter_mykad|Masukkan nombor MyKad anda|Enter your MyKad number
+checkin.failed_generic|Daftar masuk tidak berjaya. Sila jumpa Marshal.|Check-in was not successful. Please see a Marshal.
+checkin.locating|Mendapatkan lokasi anda…|Getting your location…
+checkin.location_required|Lokasi diperlukan untuk daftar masuk.|Location is required to check in.
+checkin.location_imprecise|Ketepatan lokasi terlalu rendah. Pastikan GPS dihidupkan dan cuba lagi di kawasan terbuka.|Location accuracy is too low. Turn on GPS and try again in an open area.
+checkin.outside_radius|Anda berada di luar kawasan daftar masuk venue.|You are outside the venue check-in area.
+checkin.manual|Daftar masuk manual|Manual check-in
+checkin.manual_hint|Gunakan hanya jika pemain tidak dapat daftar masuk sendiri. Sebab wajib dan direkodkan.|Use only if the player cannot check in themselves. A reason is required and recorded.
+checkin.method_self|Imbasan QR|QR scan
+checkin.method_manual|Manual (Marshal)|Manual (Marshal)
+checkin.no_sessions|Tiada sesi daftar masuk dibuka hari ini.|No check-in sessions opened today.
+checkin.not_in_squad|Anda tiada dalam skuad yang diluluskan untuk edisi ini.|You are not in an approved squad for this edition.
+checkin.not_yet|Belum hadir|Not yet
+checkin.open_session|Buka sesi daftar masuk|Open check-in session
+checkin.privacy_note|Nombor MyKad hanya digunakan untuk pengesahan dan tidak disimpan dalam bentuk asal.|Your MyKad number is only used for verification and is not stored in its original form.
+checkin.qr_invalid|Kod QR tidak sah atau telah tamat. Sila imbas kod terkini.|The QR code is invalid or expired. Please scan the latest code.
+checkin.qr_title|Kod QR daftar masuk|Check-in QR code
+checkin.scan_expired|Masa daftar masuk tamat. Sila imbas semula kod QR.|Check-in time expired. Please scan the QR code again.
+checkin.scan_here|Imbas untuk daftar masuk|Scan to check in
+checkin.search_hint|Nama atau nombor jersi|Name or jersey number
+checkin.seconds|saat|seconds
+checkin.see_marshal|Jika masalah berterusan, sila jumpa Marshal di kaunter.|If the problem continues, please see a Marshal at the desk.
+checkin.session_closed|Sesi daftar masuk telah ditutup.|The check-in session has been closed.
+checkin.session_closed_ok|Sesi ditutup.|Session closed.
+checkin.sessions_today|Sesi hari ini|Today's sessions
+checkin.start|Mula|Start
+checkin.submit|Daftar masuk|Check in
+checkin.success|Daftar masuk berjaya.|Check-in successful.
+checkin.title|Daftar masuk pemain|Player check-in
+checkin.today|Hari ini|Today
+checkin.today_date|Kehadiran hari ini (:date)|Attendance today (:date)
+checkin.venue_no_location|Koordinat venue belum ditetapkan. Sila kemas kini venue dahulu.|Venue coordinates are not set. Please update the venue first.
+checkin.device_used|Peranti ini telah digunakan untuk daftar masuk pemain lain hari ini.|This device has already been used to check in another player today.
+comp.assign|Tetapkan|Assign
+comp.auto_draw|Cabutan automatik|Automatic draw
+comp.auto_draw_confirm|Jalankan cabutan automatik kumpulan? Pasukan yang belum ditetapkan akan diagihkan secara rawak.|Run an automatic group draw? Unassigned teams will be distributed randomly.
+comp.auto_schedule|Jadual automatik|Auto-schedule
+comp.auto_schedule_help|Menjadualkan perlawanan yang belum dijadualkan ke padang aktif tanpa pertindihan pasukan atau padang.|Schedules unscheduled matches onto active fields without team or field overlaps.
+comp.bad_source|Sumber padanan tidak sah.|Invalid pairing source.
+comp.create_groups|Cipta kumpulan|Create groups
+comp.deduct|Potong mata|Deduct points
+comp.draw_lots|Cabut undi|Draw lots
+comp.fields|Padang|Fields
+comp.fixtures_confirm|Jana perlawanan peringkat kumpulan? Perlawanan sedia ada yang belum dimainkan tidak akan diduplikasi.|Generate group-stage fixtures? Existing unplayed fixtures will not be duplicated.
+comp.fixtures_created|:n perlawanan dicipta.|:n fixtures created.
+comp.generate_fixtures|Jana perlawanan kumpulan|Generate group fixtures
+comp.generate_knockout|Jana kalah mati|Generate knockout
+comp.group_full|Kumpulan sudah penuh.|The group is full.
+comp.group_stage_started|Peringkat kumpulan sudah bermula; kumpulan tidak boleh diubah.|The group stage has started; groups cannot be changed.
+comp.knockout_confirm|Jana perlawanan kalah mati (LEGEND, MASTER, AMATEUR) berdasarkan kedudukan kumpulan?|Generate knockout matches (LEGEND, MASTER, AMATEUR) from group standings?
+comp.knockout_created|:n perlawanan kalah mati dicipta.|:n knockout matches created.
+comp.knockout_started|Kalah mati sudah bermula.|The knockout stage has started.
+comp.lots_confirm|Cabut undi untuk menentukan kedudukan yang seri? Keputusan direkodkan.|Draw lots to separate tied positions? The result is recorded.
+comp.move|Pindah|Move
+comp.remove_from_group|Keluarkan daripada kumpulan|Remove from group
+comp.resolve_bracket|Kemas kini carta kalah mati|Update knockout bracket
+comp.schedule|Jadual|Schedule
+comp.schedule_now|Jadualkan|Schedule
+comp.scheduled_n|:n perlawanan dijadualkan.|:n matches scheduled.
+comp.slot_minutes|Tempoh slot (minit)|Slot length (minutes)
+comp.start_at|Mula pada|Start at
+comp.too_many_teams|Terlalu banyak pasukan untuk struktur kumpulan.|Too many teams for the group structure.
+comp.unassigned|Belum ditetapkan|Unassigned
+consent.data_processing|Pemprosesan data peribadi|Personal data processing
+consent.health|Pengisytiharan kesihatan|Health declaration
+consent.publication|Penerbitan nama, gambar dan statistik|Publication of name, photo and statistics
+consent.rules|Peraturan kejohanan|Tournament rules
+consent.terms|Terma & syarat|Terms & conditions
+cert.participation|Sijil Penyertaan|Certificate of Participation
+cert.pdf_certifies|Dengan ini disahkan bahawa|This certifies that
+cert.pdf_represented|telah mewakili :team dalam kategori :cat|represented :team in category :cat
+cert.pdf_director|Pengarah Kejohanan|Tournament Director
+cert.pdf_chairman|Pengerusi Penganjur|Organising Chairman
+cert.pdf_verify|Sahkan|Verify
+appeal.upheld_prefix|Rayuan diterima|Appeal upheld
+susp.removed_correction|Dibuang selepas pembetulan acara|Removed after event correction
+rules.copied_from|Disalin daripada :y|Copied from :y
+turnstile.failed|Pengesahan keselamatan gagal. Sila tunggu tanda ✓ pada kotak pengesahan, kemudian cuba lagi.|Security check failed. Please wait for the ✓ in the verification box, then try again.

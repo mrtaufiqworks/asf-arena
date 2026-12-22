@@ -1,0 +1,25 @@
+{
+    "name": "asf/arena",
+    "description": "ASF ARENA — ALL STARS FIESTA tournament management system",
+    "type": "project",
+    "license": "proprietary",
+    "require": {
+        "php": ">=8.1",
+        "ext-pdo": "*",
+        "ext-openssl": "*",
+        "ext-mbstring": "*",
+        "ext-gd": "*",
+        "ext-fileinfo": "*",
+        "ext-zip": "*",
+        "ext-curl": "*",
+        "ext-json": "*"
+    },
+    "autoload": {
+        "psr-4": { "App\\": "app/" }
+    },
+    "scripts": {
+        "test": "php tests/run.php",
+        "lang": "php scripts/build-lang.php"
+    },
+    "config": { "platform": { "php": "8.1" } }
+}

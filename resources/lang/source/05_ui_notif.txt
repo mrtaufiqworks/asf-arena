@@ -1,0 +1,263 @@
+ui.action|Tindakan|Action
+ui.activate|Aktifkan|Activate
+ui.add|Tambah|Add
+ui.address|Alamat|Address
+ui.all|Semua|All
+ui.all_categories|Semua kategori|All categories
+ui.all_teams|Semua pasukan|All teams
+ui.approve|Luluskan|Approve
+ui.award|Anugerah|Award
+ui.back|Kembali|Back
+ui.by|Oleh|By
+ui.cancel|Batal|Cancel
+ui.category|Kategori|Category
+ui.close|Tutup|Close
+ui.closed|Ditutup|Closed
+ui.closes|Tutup|Closes
+ui.code|Kod|Code
+ui.confirm|Sahkan|Confirm
+ui.continue|Teruskan|Continue
+ui.copy|Salin|Copy
+ui.create|Cipta|Create
+ui.date|Tarikh|Date
+ui.deactivate|Nyahaktif|Deactivate
+ui.decision|Keputusan|Decision
+ui.detail|Butiran|Detail
+ui.done|Selesai|Done
+ui.done_ok|Selesai.|Done.
+ui.edit|Sunting|Edit
+ui.edition|Edisi|Edition
+ui.email|E-mel|Email
+ui.empty|Tiada rekod.|No records.
+ui.env_testing_hint|Persekitaran Ujian — gunakan data sintetik sahaja.|Testing environment — use synthetic data only.
+ui.event|Peristiwa|Event
+ui.file|Fail|File
+ui.full_name|Nama penuh|Full name
+ui.group|Kumpulan|Group
+ui.home|Laman utama|Home
+ui.inactive|Tidak aktif|Inactive
+ui.language|Bahasa|Language
+ui.main_nav|Navigasi utama|Main navigation
+ui.manage|Urus|Manage
+ui.match|Perlawanan|Match
+ui.menu|Menu|Menu
+ui.minute|Minit|Minute
+ui.mykad|No. MyKad|MyKad no.
+ui.name|Nama|Name
+ui.new|Baharu|New
+ui.no|Tidak|No
+ui.no_edition|Tiada edisi aktif.|No active edition.
+ui.none|Tiada|None
+ui.note|Catatan|Note
+ui.opens|Dibuka|Opens
+ui.optional|Pilihan|Optional
+ui.order|Susunan|Order
+ui.phone|No. telefon|Phone
+ui.player|Pemain|Player
+ui.public_view|Paparan awam|Public view
+ui.reason|Sebab|Reason
+ui.registered|Didaftarkan|Registered
+ui.reject|Tolak|Reject
+ui.remove|Keluarkan|Remove
+ui.resource|Sumber|Resource
+ui.result|Keputusan|Result
+ui.review|Semak|Review
+ui.role|Peranan|Role
+ui.save|Simpan|Save
+ui.saved|Disimpan.|Saved.
+ui.search|Cari|Search
+ui.search_player|Cari pemain|Search player
+ui.search_team|Cari pasukan|Search team
+ui.send|Hantar|Send
+ui.size|Saiz|Size
+ui.skip|Langkau ke kandungan|Skip to content
+ui.sort|Susun|Sort
+ui.sponsors|Penaja|Sponsors
+ui.status|Status|Status
+ui.submit|Hantar|Submit
+ui.target|Sasaran|Target
+ui.team|Pasukan|Team
+ui.template|Templat|Template
+ui.theme|Tema terang/gelap|Light/dark theme
+ui.time|Masa|Time
+ui.title|Tajuk|Title
+ui.type|Jenis|Type
+ui.until|Sehingga|Until
+ui.value|Nilai|Value
+ui.venue|Venue|Venue
+ui.view|Lihat|View
+ui.view_all|Lihat semua|View all
+ui.window|Tempoh|Window
+ui.winner|Pemenang|Winner
+ui.year|Tahun|Year
+ui.yes|Ya|Yes
+upload.corrupt|Fail rosak atau tidak boleh dibaca.|The file is corrupt or unreadable.
+upload.doc_hint|PDF, JPG atau PNG, maksimum 5 MB.|PDF, JPG or PNG, max 5 MB.
+upload.failed|Muat naik gagal. Sila cuba lagi.|Upload failed. Please try again.
+upload.image_hint|JPG atau PNG, maksimum 5 MB.|JPG or PNG, max 5 MB.
+upload.missing|Tiada fail dipilih.|No file selected.
+upload.too_large|Fail terlalu besar (maksimum :mb MB).|File too large (maximum :mb MB).
+upload.too_many|Terlalu banyak fail (maksimum :n).|Too many files (maximum :n).
+upload.type|Jenis fail tidak dibenarkan.|File type not allowed.
+upload.unsafe|Fail ditolak atas sebab keselamatan.|The file was rejected for security reasons.
+users.create|Cipta pengguna kakitangan|Create staff user
+users.create_help|Pengguna menerima pautan jemputan melalui e-mel untuk menetapkan kata laluan. Admin wajib mengaktifkan MFA.|The user receives an email invitation link to set a password. Admins must enable MFA.
+users.default|Lalai peranan|Role default
+users.deny|Nafikan|Deny
+users.grant|Benarkan|Grant
+users.inherit|Ikut peranan|Inherit
+users.invite|Hantar jemputan|Send invitation
+users.invited|Jemputan dihantar.|Invitation sent.
+users.override|Pengecualian|Override
+users.perm_fixed|Kebenaran peranan ini tetap dan tidak boleh diubah.|Permissions for this role are fixed and cannot be changed.
+users.perm_stepup|Perubahan kebenaran memerlukan pengesahan semula dan direkodkan dalam log audit.|Permission changes require re-authentication and are recorded in the audit log.
+users.permission|Kebenaran|Permission
+users.permissions|Kebenaran|Permissions
+users.resend_invite|Hantar semula jemputan|Resend invitation
+users.reset_mfa|Set semula MFA|Reset MFA
+users.reset_mfa_confirm|Set semula MFA pengguna ini? Mereka perlu mendaftar semula aplikasi pengesah.|Reset this user's MFA? They must re-enrol their authenticator app.
+users.revoke_sessions|Log keluar semua sesi|Sign out all sessions
+users.suspend|Gantung akaun|Suspend account
+val.accepted|Sila tandakan untuk bersetuju.|Please tick to agree.
+val.between|Nilai di luar julat yang dibenarkan.|Value outside the allowed range.
+val.confirm_phrase|Frasa pengesahan tidak sepadan.|The confirmation phrase does not match.
+val.date|Tarikh tidak sah.|Invalid date.
+val.datetime|Tarikh dan masa tidak sah.|Invalid date and time.
+val.email|Alamat e-mel tidak sah.|Invalid email address.
+val.format|Format tidak sah.|Invalid format.
+val.in|Pilihan tidak sah.|Invalid choice.
+val.int|Mesti nombor bulat.|Must be a whole number.
+val.jersey|Nombor jersi mesti antara 0 hingga 99.|Jersey number must be between 0 and 99.
+val.max|Terlalu panjang.|Too long.
+val.max_num|Nilai terlalu besar.|Value too large.
+val.min|Terlalu pendek.|Too short.
+val.min_num|Nilai terlalu kecil.|Value too small.
+val.money|Jumlah wang tidak sah (contoh: 900.00).|Invalid amount (e.g. 900.00).
+val.mykad|Nombor MyKad tidak sah (12 digit).|Invalid MyKad number (12 digits).
+val.name|Nama mengandungi aksara yang tidak dibenarkan.|The name contains characters that are not allowed.
+val.password_common|Kata laluan terlalu biasa. Pilih frasa lain.|Password is too common. Choose another phrase.
+val.password_long|Kata laluan terlalu panjang.|Password is too long.
+val.password_mismatch|Kata laluan tidak sepadan.|Passwords do not match.
+val.password_short|Kata laluan mesti sekurang-kurangnya 12 aksara.|Password must be at least 12 characters.
+val.password_weak|Kata laluan terlalu lemah.|Password is too weak.
+val.phone|Nombor telefon Malaysia tidak sah.|Invalid Malaysian phone number.
+val.reason_required|Sebab diperlukan (3–500 aksara).|A reason is required (3–500 characters).
+val.required|Wajib diisi.|Required.
+val.school_required|Sila pilih sekolah atau nyatakan nama sekolah.|Please choose a school or enter the school name.
+val.string|Teks tidak sah.|Invalid text.
+val.url|URL tidak sah.|Invalid URL.
+val.year|Tahun tidak sah.|Invalid year.
+notif.announcement.title|Pengumuman baharu|New announcement
+notif.announcement.body|:title|:title
+notif.account_approved.title|Akaun diluluskan|Account approved
+notif.account_approved.body|Akaun kapten anda telah diluluskan. Anda kini boleh membuat bayaran deposit dan mendaftar pasukan.|Your captain account has been approved. You can now pay the deposit and register your team.
+notif.appeal_decided.title|Keputusan rayuan|Appeal decision
+notif.appeal_decided.body|Rayuan anda: :result.|Your appeal: :result.
+notif.appeal_submitted.title|Rayuan baharu|New appeal
+notif.appeal_submitted.body|:team menghantar rayuan.|:team submitted an appeal.
+notif.amendment_approved.title|Pindaan diluluskan|Amendment approved
+notif.amendment_approved.body|Permohonan pindaan skuad anda telah diluluskan.|Your squad amendment request has been approved.
+notif.amendment_rejected.title|Pindaan ditolak|Amendment rejected
+notif.amendment_rejected.body|Permohonan pindaan skuad anda telah ditolak.|Your squad amendment request has been rejected.
+notif.amendment_requested.title|Permohonan pindaan|Amendment request
+notif.amendment_requested.body|:team memohon pindaan skuad.|:team requested a squad amendment.
+notif.backup_failed.title|Sandaran gagal|Backup failed
+notif.backup_failed.body|Sandaran berjadual gagal. Sila semak status sistem.|A scheduled backup failed. Please check system status.
+notif.balance_reminder.title|Peringatan baki bayaran|Balance payment reminder
+notif.balance_reminder.body|Baki yuran perlu dijelaskan sebelum :date.|The fee balance must be paid before :date.
+notif.captain_change.title|Permohonan tukar kapten|Captain change request
+notif.captain_change.body|Terdapat permohonan tukar kapten untuk disemak.|There is a captain change request to review.
+notif.captain_pending.title|Kapten baharu|New captain
+notif.captain_pending.body|:name menunggu kelulusan akaun.|:name is awaiting account approval.
+notif.certificates_ready.title|Sijil tersedia|Certificates available
+notif.certificates_ready.body|Sijil penyertaan kini boleh dimuat turun oleh pemain.|Participation certificates can now be downloaded by players.
+notif.fine_issued.title|Denda dikenakan|Fine issued
+notif.fine_issued.body|Denda :amount telah dikenakan kepada pasukan anda.|A fine of :amount has been issued to your team.
+notif.fixture_changed.title|Jadual perlawanan berubah|Fixture changed
+notif.fixture_changed.body|Masa atau padang perlawanan #:no telah berubah.|The time or field of match #:no has changed.
+notif.incident_reported.title|Insiden dilaporkan|Incident reported
+notif.incident_reported.body|Insiden baharu: :type.|New incident: :type.
+notif.invite_used.title|Pemain mendaftar|Player registered
+notif.invite_used.body|Pautan jemputan ":label" telah digunakan. Sila semak pemain baharu.|Invitation link ":label" has been used. Please review the new player.
+notif.knockout_qualified.title|Layak ke kalah mati|Qualified for knockout
+notif.knockout_qualified.body|Pasukan anda layak ke perlawanan #:no.|Your team qualified for match #:no.
+notif.lineup_confirm.title|Sahkan kesebelasan utama|Confirm line-up
+notif.lineup_confirm.body|Marshal telah memasukkan kesebelasan utama. Sila semak dan sahkan.|The Marshal has entered your line-up. Please review and confirm.
+notif.marshal_assigned.title|Tugasan perlawanan|Match assignment
+notif.marshal_assigned.body|Anda ditugaskan ke perlawanan #:no.|You are assigned to match #:no.
+notif.match_finalized.title|Keputusan muktamad|Result finalized
+notif.match_finalized.body|Keputusan perlawanan #:no telah dimuktamadkan.|The result of match #:no is finalized.
+notif.match_interrupted.title|Perlawanan diganggu|Match interrupted
+notif.match_interrupted.body|Perlawanan #:no diganggu dan memerlukan semakan Admin.|Match #:no is interrupted and needs Admin review.
+notif.match_started.title|Perlawanan bermula|Match started
+notif.match_started.body|Perlawanan #:no telah bermula.|Match #:no has started.
+notif.match_upcoming.title|Perlawanan akan datang|Upcoming match
+notif.match_upcoming.body|Perlawanan #:no bermula pada :time. Pastikan pemain daftar masuk.|Match #:no starts at :time. Make sure players check in.
+notif.payment_rejected.title|Bayaran ditolak|Payment rejected
+notif.payment_rejected.body|Bukti bayaran ditolak: :reason|Payment evidence rejected: :reason
+notif.payment_verified.title|Bayaran disahkan|Payment verified
+notif.payment_verified.body|Bayaran anda telah disahkan dan resit dijana.|Your payment has been verified and a receipt issued.
+notif.player_approved.title|Pemain diluluskan|Player approved
+notif.player_approved.body|Pemain #:jersey telah diluluskan.|Player #:jersey has been approved.
+notif.player_ineligible.title|Pemain tidak layak|Player ineligible
+notif.player_ineligible.body|Pemain #:jersey didapati tidak layak. Sila semak skuad.|Player #:jersey was found ineligible. Please check the squad.
+notif.player_ineligible_admin.title|Pemain tidak layak|Player ineligible
+notif.player_ineligible_admin.body|Pemain dalam :team didapati tidak layak.|A player in :team was found ineligible.
+notif.player_rejected.title|Pemain ditolak|Player rejected
+notif.player_rejected.body|Pemain #:jersey ditolak: :reason|Player #:jersey rejected: :reason
+notif.player_suspended.title|Penggantungan pemain|Player suspension
+notif.player_suspended.body|:type (:n) dikenakan kepada pemain pasukan anda.|:type (:n) applied to a player in your team.
+notif.privacy_request.title|Permohonan privasi|Privacy request
+notif.privacy_request.body|Permohonan baharu: :type.|New request: :type.
+notif.protest_decided.title|Keputusan bantahan|Protest decision
+notif.protest_decided.body|Bantahan anda: :result.|Your protest: :result.
+notif.protest_submitted.title|Bantahan baharu|New protest
+notif.protest_submitted.body|:team menghantar bantahan.|:team submitted a protest.
+notif.result_confirm.title|Sahkan keputusan|Confirm result
+notif.result_confirm.body|Sila sahkan keputusan perlawanan #:no.|Please confirm the result of match #:no.
+notif.result_disputed.title|Keputusan dipertikaikan|Result disputed
+notif.result_disputed.body|Keputusan perlawanan #:no dipertikaikan.|The result of match #:no is disputed.
+notif.schedule_changed.title|Jadual berubah|Schedule changed
+notif.schedule_changed.body|Jadual perlawanan #:no telah berubah.|The schedule of match #:no has changed.
+notif.squad_approved.title|Skuad diluluskan|Squad approved
+notif.squad_approved.body|Skuad anda telah diluluskan dan dikunci.|Your squad has been approved and locked.
+notif.squad_confirmed.title|Skuad disahkan|Squad confirmed
+notif.squad_confirmed.body|:team telah mengesahkan skuad.|:team has confirmed its squad.
+notif.squad_returned.title|Skuad dikembalikan|Squad returned
+notif.squad_returned.body|Skuad dikembalikan untuk pembetulan: :reason|Squad returned for correction: :reason
+notif.team_approved.title|Pasukan diluluskan|Team approved
+notif.team_approved.body|:team telah diluluskan. Sila daftarkan pemain.|:team has been approved. Please register players.
+notif.team_cancelled.title|Pasukan dibatalkan|Team cancelled
+notif.team_cancelled.body|Pendaftaran pasukan dibatalkan: :reason|Team registration cancelled: :reason
+notif.team_disqualified.title|Pasukan dibatalkan kelayakan|Team disqualified
+notif.team_disqualified.body|Pasukan anda dibatalkan kelayakan: :reason|Your team has been disqualified: :reason
+notif.team_overdue.title|Bayaran tertunggak|Payment overdue
+notif.team_overdue.body|:team belum menjelaskan bayaran selepas tarikh akhir.|:team has not paid after the deadline.
+notif.team_rejected.title|Pasukan ditolak|Team rejected
+notif.team_rejected.body|Pendaftaran pasukan ditolak: :reason|Team registration rejected: :reason
+notif.team_submitted.title|Pasukan baharu|New team
+notif.team_submitted.body|:team menghantar pendaftaran.|:team submitted a registration.
+notif.team_waitlisted.title|Senarai menunggu|Waitlisted
+notif.team_waitlisted.body|:team berada dalam senarai menunggu.|:team is on the waitlist.
+notif.team_withdrawn.title|Pasukan menarik diri|Team withdrawn
+notif.team_withdrawn.body|Pasukan ditarik diri: :reason|Team withdrawn: :reason
+notif.waitlist_slot.title|Slot kosong|Slot available
+notif.waitlist_slot.body|Slot telah kosong; semak senarai menunggu.|A slot is available; check the waitlist.
+notif.window_closing.title|Tempoh hampir tamat|Window closing
+notif.window_closing.body|:window tamat pada :date.|:window closes on :date.
+notif.window_reopened.title|Tempoh dibuka semula|Window reopened
+notif.window_reopened.body|:window dibuka semula untuk pasukan anda.|:window has been reopened for your team.
+mail.account_exists.subject|ASF ARENA: percubaan pendaftaran|ASF ARENA: sign-up attempt
+mail.account_exists.body|Seseorang cuba mendaftar dengan e-mel ini, tetapi akaun sudah wujud. Jika ini anda, log masuk atau tetapkan semula kata laluan: :link|Someone tried to sign up with this email, but an account already exists. If this was you, sign in or reset your password: :link
+mail.account_rejected.subject|ASF ARENA: permohonan akaun|ASF ARENA: account application
+mail.account_rejected.body|Permohonan akaun kapten anda tidak diluluskan. Sebab: :reason|Your captain account application was not approved. Reason: :reason
+mail.cert_otp.subject|ASF ARENA: kod sijil|ASF ARENA: certificate code
+mail.cert_otp.body|Kod pengesahan anda ialah :code. Kod sah selama 10 minit. Jangan kongsi kod ini.|Your verification code is :code. It is valid for 10 minutes. Do not share this code.
+mail.password_reset.subject|ASF ARENA: tetapkan semula kata laluan|ASF ARENA: password reset
+mail.password_reset.body|Gunakan pautan ini untuk menetapkan semula kata laluan (sah 60 minit): :link — Jika anda tidak meminta, abaikan e-mel ini.|Use this link to reset your password (valid for 60 minutes): :link — If you did not request this, ignore this email.
+mail.privacy_otp.subject|ASF ARENA: kod pengesahan|ASF ARENA: verification code
+mail.privacy_otp.body|Kod pengesahan anda ialah :code. Kod sah selama 10 minit.|Your verification code is :code. It is valid for 10 minutes.
+mail.staff_invite.subject|ASF ARENA: jemputan kakitangan|ASF ARENA: staff invitation
+mail.staff_invite.body|Anda dijemput sebagai :role. Tetapkan kata laluan melalui pautan ini: :link|You have been invited as :role. Set your password using this link: :link
+mail.verify_email.subject|ASF ARENA: sahkan e-mel|ASF ARENA: verify your email
+mail.verify_email.body|Sahkan e-mel anda melalui pautan ini: :link|Verify your email using this link: :link

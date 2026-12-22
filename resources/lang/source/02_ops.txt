@@ -1,0 +1,285 @@
+console.add_pair|Tambah pasangan|Add pair
+console.awaiting|Menunggu|Awaiting
+console.clash|Warna jersi bertembung — pasukan tuan rumah disyorkan memakai jersi kedua.|Kit colours clash — the home team is advised to wear its second kit.
+console.commit|Sahkan penggantian|Commit substitution
+console.end_first|Tamat separuh masa pertama|End first half
+console.fill|Isi kekosongan|Fill vacancy
+console.finalize|Muktamadkan keputusan|Finalize result
+console.first_kicker|Pasukan yang menendang dahulu:|Team kicking first:
+console.full_time|Tamat perlawanan|Full time
+console.in|Masuk|In
+console.injury_sub|Ganti cedera|Injury sub
+console.interrupt|Gangguan|Interruption
+console.jersey|Jersi|Kit
+console.kickoff|Sepak mula|Kick-off
+console.leaves_field|Pemain meninggalkan padang dan tidak boleh kembali?|Player leaves the field and cannot return?
+console.lineup|Kesebelasan utama|Line-up
+console.missed|Terlepas|Missed
+console.not_confirmed|Belum disahkan|Not confirmed
+console.offline|Luar talian — tindakan disimpan dan akan dihantar semula.|Offline — actions are saved and will be resent.
+console.out|Keluar|Out
+console.pause|Jeda|Pause
+console.pending|Menunggu hantaran|Pending
+console.quota|Peluang ganti|Sub windows
+console.report|Laporan perlawanan (PDF)|Match report (PDF)
+console.resume|Sambung|Resume
+console.resume_int|Sambung selepas gangguan|Resume after interruption
+console.revert|Batal penggantian|Revert sub
+console.scored|Gol|Scored
+console.search_jersey|Cari nombor jersi|Search jersey number
+console.select_starters|Pilih 9–11 pemain utama dan seorang penjaga gol.|Select 9–11 starters and one goalkeeper.
+console.sheet|Borang perlawanan (PDF)|Match sheet (PDF)
+console.start_second|Mula separuh masa kedua|Start second half
+console.sub|Ganti pemain|Substitution
+console.submit_lineup|Hantar kesebelasan utama|Submit line-up
+console.synced|Disegerakkan|Synced
+console.teammate_confirm|Pengesahan rakan sepasukan|Teammate confirmation
+console.vacancies|Kekosongan|Vacancies
+console.void|Batal|Void
+console.void_last|Batal tendangan terakhir|Void last kick
+content.also_public|Papar juga di laman awam|Also show on the public site
+content.announced|Pengumuman dihantar kepada :n pengguna.|Announcement sent to :n users.
+content.aud_all|Semua pengguna|All users
+content.aud_captains|Semua kapten|All captains
+content.aud_category|Kategori terpilih|Selected categories
+content.aud_marshals|Marshal|Marshals
+content.aud_public|Awam sahaja|Public only
+content.aud_teams|Pasukan terpilih|Selected teams
+content.audience|Sasaran|Audience
+content.bank_details|Butiran akaun bank untuk bayaran|Bank account details for payment
+content.body_en|Kandungan (English)|Body (English)
+content.body_ms|Kandungan (Bahasa Melayu)|Body (Bahasa Melayu)
+content.new_announcement|Pengumuman baharu|New announcement
+content.pages|Halaman & maklumat|Pages & information
+content.pinned|Sematkan di atas|Pin to top
+content.publish|Terbitkan|Publish
+content.select_teams|Pilih pasukan|Select teams
+content.tagline_en|Slogan (English)|Tagline (English)
+content.tagline_ms|Slogan (Bahasa Melayu)|Tagline (Bahasa Melayu)
+content.targets|Sasaran khusus|Specific targets
+content.targets_help|Pilih kategori atau pasukan jika sasaran ialah "Kategori terpilih" atau "Pasukan terpilih".|Choose categories or teams when the audience is "Selected categories" or "Selected teams".
+content.tier|Peringkat|Tier
+content.tier_gold|Emas|Gold
+content.tier_media|Media|Media
+content.tier_partner|Rakan kongsi|Partner
+content.tier_title|Penaja utama|Title sponsor
+content.title_en|Tajuk (English)|Title (English)
+content.title_ms|Tajuk (Bahasa Melayu)|Title (Bahasa Melayu)
+content.unpublished|Belum diterbitkan|Unpublished
+dir.alias_add|Tambah nama alternatif|Add alias
+dir.aliases|Nama alternatif|Aliases
+dir.coords|Koordinat (untuk daftar masuk)|Coordinates (for check-in)
+dir.existing|Sedia ada|Existing
+dir.field_add|Tambah padang|Add field
+dir.lat|Latitud|Latitude
+dir.lng|Longitud|Longitude
+dir.other|Lain-lain|Other
+dir.radius|Radius daftar masuk (meter)|Check-in radius (metres)
+dir.school_new|Sekolah baharu|New school
+dir.schools|Sekolah|Schools
+dir.state|Negeri|State
+dir.type|Jenis sekolah|School type
+dir.venue_save|Simpan venue|Save venue
+disc.add_blacklist|Tambah ke senarai hitam|Add to blacklist
+disc.add_sanction|Tambah sekatan|Add sanction
+disc.blacklist|Senarai hitam|Blacklist
+disc.card|Kad|Card
+disc.cards|Rekod kad|Card record
+disc.matches|Perlawanan|Matches
+disc.no_blacklist|Tiada senarai hitam.|No blacklist entries.
+disc.no_cards|Tiada kad.|No cards.
+disc.no_suspensions|Tiada penggantungan.|No suspensions.
+disc.overturn|Batalkan keputusan|Overturn
+disc.revoke|Tarik balik|Revoke
+disc.revoked|Ditarik balik|Revoked
+disc.served|Telah dijalani|Served
+disc.suspensions|Penggantungan|Suspensions
+disc.type|Jenis|Type
+disc.until|Sehingga|Until
+discipline.title|Disiplin|Discipline
+edition.activate|Aktifkan edisi|Activate edition
+edition.activate_confirm|Aktifkan edisi ini? Peraturan yang belum disemak akan disekat sehingga Admin menyemaknya.|Activate this edition? Unreviewed policies block activation until an Admin reviews them.
+edition.archive|Arkibkan|Archive
+edition.archive_confirm|Arkibkan edisi ini? Data menjadi baca sahaja.|Archive this edition? Data becomes read-only.
+edition.blank|Edisi kosong|Blank edition
+edition.copy_from|Salin tetapan daripada|Copy settings from
+edition.copy_help|Menyalin kategori, peraturan dan venue sahaja. Pasukan, pemain dan data peribadi tidak disalin.|Copies categories, rules and venues only. Teams, players and personal data are not copied.
+edition.details|Butiran edisi|Edition details
+edition.end|Tarikh tamat|End date
+edition.end_help|Tarikh terakhir kejohanan (waktu Malaysia).|Last tournament date (Malaysia time).
+edition.historical|Edisi sejarah|Historical edition
+edition.historical_entry|Kemasukan data sejarah|Historical data entry
+edition.historical_help|Untuk merekod juara dan anugerah edisi lalu tanpa pendaftaran penuh.|To record champions and awards of past editions without full registration.
+edition.new|Edisi baharu|New edition
+edition.no_categories|Edisi ini belum mempunyai kategori.|This edition has no categories yet.
+edition.none_active|Tiada edisi aktif.|No active edition.
+edition.policy_intro|Perkara berikut belum disahkan oleh penganjur dan menggunakan nilai lalai yang boleh dikonfigurasi. Semak sebelum mengaktifkan edisi.|The following items are not confirmed by the organisers and use configurable defaults. Review them before activating the edition.
+edition.policy_review_required|Semakan polisi diperlukan sebelum pengaktifan.|Policy review is required before activation.
+edition.policy_title|Polisi untuk disemak|Policies to review
+edition.published|Diterbitkan|Published
+edition.reevaluate|Nilai semula kelayakan|Re-evaluate eligibility
+edition.review_confirm|Sahkan bahawa polisi ini telah disemak dan dipersetujui?|Confirm these policies have been reviewed and agreed?
+edition.review_policies|Tandakan polisi telah disemak|Mark policies reviewed
+edition.start|Tarikh mula|Start date
+edition.year_exists|Edisi untuk tahun ini sudah wujud.|An edition for this year already exists.
+editions.none|Tiada edisi lalu.|No past editions.
+editions.teams|:n pasukan|:n teams
+elig.birth_year|Tahun lahir tidak sepadan dengan kategori.|Birth year does not match the category.
+elig.blacklisted|Pemain disenarai hitam.|Player is blacklisted.
+elig.captain_must_be_alumni|Kapten mesti alumni sekolah yang diwakili.|The captain must be an alumnus of the school represented.
+elig.disqualified|Pemain dibatalkan kelayakan.|Player is disqualified.
+elig.identity_name_check|Nama tidak sepadan dengan rekod identiti terdahulu — semakan manual diperlukan.|Name does not match an earlier identity record — manual check required.
+elig.import_school_participates|Pemain import tidak boleh berasal dari sekolah yang turut bertanding dalam kategori yang sama.|An import player cannot come from a school that also competes in the same category.
+elig.team_inactive|Pasukan tidak aktif.|Team is not active.
+err.concurrent_retry|Rekod ini sedang dikemas kini oleh pengguna lain. Sila cuba semula.|This record is being updated by another user. Please try again.
+err.csrf|Sesi borang telah tamat. Sila muat semula halaman dan cuba lagi.|The form session expired. Please reload the page and try again.
+err.document_unavailable|Dokumen tidak tersedia buat masa ini.|The document is not available at the moment.
+err.http_400|Permintaan tidak sah.|Bad request.
+err.http_401|Sila log masuk untuk meneruskan.|Please sign in to continue.
+err.http_403|Anda tidak mempunyai kebenaran untuk halaman ini.|You do not have permission to access this page.
+err.http_404|Halaman tidak dijumpai.|Page not found.
+err.http_405|Kaedah tidak dibenarkan.|Method not allowed.
+err.http_410|Pautan ini telah tamat tempoh.|This link has expired.
+err.http_413|Fail terlalu besar.|File too large.
+err.http_419|Sesi borang telah tamat. Sila muat semula halaman.|The form session expired. Please reload the page.
+err.http_422|Maklumat tidak sah.|Invalid information.
+err.http_429|Terlalu banyak permintaan. Sila cuba sebentar lagi.|Too many requests. Please try again shortly.
+err.http_500|Ralat sistem. Sila cuba lagi. Jika berterusan, hubungi penganjur dengan ID rujukan.|System error. Please try again. If it continues, contact the organisers with the reference ID.
+err.http_503|Perkhidmatan tidak tersedia buat sementara waktu.|Service temporarily unavailable.
+err.module_disabled|Modul ini dimatikan buat sementara waktu oleh penganjur.|This module has been temporarily disabled by the organisers.
+err.origin|Permintaan ditolak (asal tidak sah).|Request rejected (invalid origin).
+err.stale|Rekod telah berubah sejak anda membukanya. Sila muat semula dan cuba lagi.|The record changed since you opened it. Please reload and try again.
+err.testing_only|Tindakan ini hanya dibenarkan dalam persekitaran Ujian.|This action is only allowed in the Testing environment.
+err.validation|Sila semak maklumat yang dimasukkan.|Please check the information entered.
+event.already_void|Peristiwa ini telah dibatalkan.|This event has already been voided.
+event.assist_invalid|Pembantu jaringan tidak sah.|Invalid assist player.
+event.assist_only_for_goal|Bantuan hanya untuk gol.|Assists are only for goals.
+event.goal|Gol|Goal
+event.injury|Kecederaan|Injury
+event.misconduct|Salah laku|Misconduct
+event.own_goal|Gol sendiri|Own goal
+event.penalty_goal|Gol penalti|Penalty goal
+event.penalty_missed|Penalti terlepas|Penalty missed
+event.player_not_in_match|Pemain tiada dalam perlawanan ini.|Player is not in this match.
+event.player_not_on_field|Pemain tiada di padang.|Player is not on the field.
+event.player_sent_off|Pemain telah dibuang padang.|Player has been sent off.
+event.red|Kad merah|Red card
+event.second_yellow|Kad kuning kedua (merah)|Second yellow (red)
+event.second_yellow_without_first|Kad kuning kedua memerlukan kad kuning pertama.|A second yellow requires a first yellow.
+event.use_substitution_revert|Gunakan "Batal penggantian" untuk membetulkan penggantian.|Use "Revert sub" to correct a substitution.
+event.yellow|Kad kuning|Yellow card
+event.interruption|Gangguan|Interruption
+event.sub_normal|Penggantian|Substitution
+event.sub_injury|Penggantian cedera|Injury substitution
+event.sub_fill|Mengisi kekosongan|Vacancy filled
+field.duplicate|Nama padang sudah wujud di venue ini.|A field with this name already exists at this venue.
+filter.live|Langsung|Live
+filter.results|Keputusan|Results
+filter.upcoming|Akan datang|Upcoming
+health.fit|Sihat dan layak bermain|Fit to play
+health.fit_with_condition|Layak bermain dengan keadaan kesihatan yang dimaklumkan|Fit to play with a declared condition
+hof.none|Tiada rekod lagi.|No records yet.
+home.born|Kelahiran :year|Born :year
+home.headline|Kejohanan Bola Sepak Alumni ALL STARS FIESTA|ALL STARS FIESTA Alumni Football Tournament
+home.lead|Jadual, keputusan langsung, kedudukan, carta kalah mati dan statistik pemain — semuanya di satu tempat.|Fixtures, live results, standings, knockout bracket and player statistics — all in one place.
+home.live_now|Sedang berlangsung|Live now
+home.no_results|Belum ada keputusan.|No results yet.
+home.no_upcoming|Tiada perlawanan akan datang.|No upcoming matches.
+home.results|Keputusan terkini|Latest results
+home.upcoming|Perlawanan akan datang|Upcoming matches
+incident.close|Tutup insiden|Close incident
+incident.description|Penerangan|Description
+incident.evidence|Bukti (gambar/video)|Evidence (photo/video)
+incident.mine|Laporan saya|My reports
+incident.new|Laporan insiden baharu|New incident report
+incident.no_match|Tiada perlawanan berkaitan|No related match
+incident.none|Tiada insiden.|No incidents.
+incident.reported|Insiden dilaporkan.|Incident reported.
+incident.submit|Hantar laporan|Submit report
+incident.type|Jenis insiden|Incident type
+incident.misconduct|Salah laku|Misconduct
+incident.violence|Keganasan|Violence
+incident.ineligible_player|Pemain tidak layak|Ineligible player
+incident.injury|Kecederaan serius|Serious injury
+incident.crowd|Penonton|Crowd
+incident.facility|Kemudahan / padang|Facility / field
+incident.other|Lain-lain|Other
+invite.create|Cipta pautan jemputan|Create invitation link
+invite.created|Pautan jemputan dicipta.|Invitation link created.
+invite.expires|Tamat tempoh|Expires
+invite.help|Hantar pautan ini kepada seorang pemain sahaja. Pautan sah sekali dan tamat tempoh secara automatik.|Send this link to one player only. It works once and expires automatically.
+invite.invalid|Pautan jemputan tidak sah, telah digunakan atau tamat tempoh.|The invitation link is invalid, already used or expired.
+invite.join_for|Pendaftaran pemain untuk :team|Player registration for :team
+invite.join_title|Daftar sebagai pemain|Register as a player
+invite.label|Label (contoh: nama panggilan)|Label (e.g. nickname)
+invite.link|Pautan jemputan|Invitation link
+invite.link_help|Salin dan hantar melalui WhatsApp atau e-mel.|Copy and send via WhatsApp or email.
+invite.link_once|Pautan ini dipaparkan sekali sahaja — salin sekarang.|This link is shown once only — copy it now.
+invite.none|Tiada jemputan.|No invitations.
+invite.registered|Pendaftaran diterima. Kapten dan Admin akan menyemak maklumat anda.|Registration received. The captain and Admin will review your details.
+invite.revoke|Batalkan|Revoke
+invite.revoked|Dibatalkan|Revoked
+invite.title|Jemputan pemain|Player invitations
+invite.open|Aktif|Open
+invite.used|Telah digunakan|Used
+invite.expired|Tamat tempoh|Expired
+invitation.created|Jemputan dicipta.|Invitation created.
+invitation.revoked|Jemputan dibatalkan.|Invitation revoked.
+lineup.confirm|Sahkan|Confirm
+lineup.confirmed|Kesebelasan utama disahkan.|Line-up confirmed.
+lineup.first_half_suspended_cannot_start|Pemain #:jersey digantung untuk separuh masa pertama dan tidak boleh memulakan perlawanan.|Player #:jersey is suspended for the first half and cannot start.
+lineup.goalkeeper_required|Seorang penjaga gol mesti dipilih daripada pemain utama.|A goalkeeper must be selected from the starters.
+lineup.not_pending|Kesebelasan utama ini tidak menunggu pengesahan.|This line-up is not awaiting confirmation.
+lineup.not_submitted|Kesebelasan utama belum dihantar.|Line-up not submitted yet.
+lineup.reject|Tolak|Reject
+lineup.reject_reason|Nyatakan kesilapan dalam kesebelasan utama.|State what is wrong with the line-up.
+lineup.rejected|Kesebelasan utama ditolak; Marshal akan membetulkannya.|Line-up rejected; the Marshal will correct it.
+lineup.size|Kesebelasan utama mesti antara :min hingga :max pemain.|The line-up must have between :min and :max players.
+lineup.subs_auto|Semua pemain lain yang layak dan hadir menjadi pemain simpanan secara automatik.|All other eligible, checked-in players become substitutes automatically.
+lineup.teammate_confirmation_required|Pengesahan oleh rakan sepasukan memerlukan sebab.|Teammate confirmation requires a reason.
+lineup.title|Kesebelasan utama|Starting line-up
+lineup.version|Versi :v|Version :v
+live.none|Tiada perlawanan sedang berlangsung.|No matches in progress.
+live.sound|Bunyi|Sound
+live.subtitle|Skor dikemas kini secara automatik.|Scores update automatically.
+maint.body|Sistem sedang diselenggara. Sila cuba sebentar lagi.|The system is under maintenance. Please try again shortly.
+maint.title|Penyelenggaraan|Maintenance
+marshal.all_matches|Semua perlawanan|All matches
+marshal.assigned_only|Perlawanan yang ditugaskan kepada anda|Matches assigned to you
+marshal.no_matches|Tiada perlawanan.|No matches.
+marshal.open|Buka konsol|Open console
+marshal.open_sessions|:n sesi daftar masuk dibuka|:n check-in sessions open
+marshal.today|Hari ini|Today
+match.assist|Bantuan|Assist
+match.both_absent_knockout|Kedua-dua pasukan tidak hadir dalam kalah mati — keputusan Admin diperlukan.|Both teams absent in a knockout — an Admin decision is required.
+match.cannot_pause|Perlawanan tidak boleh dijeda sekarang.|The match cannot be paused now.
+match.cannot_resume|Perlawanan tidak boleh disambung sekarang.|The match cannot be resumed now.
+match.downstream_played|Perlawanan seterusnya (#:no) sudah dimainkan; perubahan memerlukan semakan Admin.|A downstream match (#:no) has already been played; changes require Admin review.
+match.duration_too_short|Tempoh baharu terlalu pendek berbanding masa yang telah berlalu.|The new duration is shorter than the time already played.
+match.finalized_locked|Keputusan telah dimuktamadkan dan dikunci.|The result is finalized and locked.
+match.goalkeeper|Penjaga gol|Goalkeeper
+match.grace_not_elapsed|Tempoh tunggu :min minit belum berlalu.|The :min-minute grace period has not elapsed.
+match.interruption|Gangguan|Interruption
+match.invalid_transition|Tindakan tidak sah daripada status ":from".|Action not allowed from status ":from".
+match.jersey_not_selected|Set jersi belum dipilih.|Kits have not been selected.
+match.lineup_locked|Kesebelasan utama telah dikunci.|The line-up is locked.
+match.lineup_pending|Kesebelasan utama belum diumumkan.|Line-up not announced yet.
+match.lineup_unconfirmed|Kedua-dua kesebelasan utama mesti disahkan sebelum sepak mula.|Both line-ups must be confirmed before kick-off.
+match.lineups|Kesebelasan utama|Line-ups
+match.no_events|Tiada peristiwa lagi.|No events yet.
+match.not_active|Perlawanan tidak aktif.|The match is not active.
+match.not_awaiting_result|Perlawanan tidak menunggu keputusan.|The match is not awaiting a result.
+match.not_finalized|Perlawanan belum dimuktamadkan.|The match is not finalized.
+match.not_interrupted|Perlawanan tidak dalam keadaan gangguan.|The match is not interrupted.
+match.not_pre|Perlawanan sudah bermula.|The match has already started.
+match.off|Keluar|Off
+match.pens|penalti|pens
+match.shootout|Sepakan penalti|Penalty shoot-out
+match.subs|Penggantian|Substitutions
+match.team_not_in_match|Pasukan tidak terlibat dalam perlawanan ini.|Team is not in this match.
+match.team_payment_outstanding|Pasukan masih mempunyai bayaran tertunggak.|The team still has outstanding payments.
+match.teams_unresolved|Pasukan untuk perlawanan ini belum ditentukan.|The teams for this match are not decided yet.
+match.timeline|Garis masa|Timeline
+match.below_minimum|Pasukan kurang daripada bilangan minimum pemain — perlawanan diganggu untuk semakan Admin.|A team is below the minimum number of players — the match is interrupted for Admin review.
+matches.none|Tiada perlawanan.|No matches.
+matches.tbd|Akan ditentukan|To be decided

@@ -1,0 +1,25 @@
+# ASF ARENA — LOCALHOST (XAMPP) untuk demo. DATA REKAAN SAHAJA. Tiada rahsia sebenar dalam fail ini.
+# Dijana untuk C:\xampp\htdocs\zz_asfarena. Jalankan zz_setup.bat sekali, kemudian zz_start.bat.
+APP_ENV=testing
+APP_DEBUG=1
+APP_URL=http://127.0.0.1:8001
+TESTING_DB_GUARD=local-only
+
+DB_HOST=127.0.0.1
+DB_PORT=3306
+DB_NAME=zz_asfarena
+DB_USER=root
+DB_PASS=
+
+STORAGE_PATH=C:/xampp/htdocs/zz_asfarena/local-data/storage
+KEYRING_PATH=C:/xampp/htdocs/zz_asfarena/local-data/storage/keys/keyring.json
+PUBLIC_PATH=C:/xampp/htdocs/zz_asfarena/public
+
+VAULT_DRIVER=local
+DOCUMENT_DRIVER=local
+MAIL_DRIVER=file
+MAIL_FROM=no-reply@asf.local
+MAIL_FROM_NAME="ASF ARENA (DEMO)"
+
+SESSION_SECURE=0
+HSTS_ENABLED=0

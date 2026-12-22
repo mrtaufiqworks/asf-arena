@@ -1,0 +1,10 @@
+User-agent: *
+Disallow: /admin
+Disallow: /captain
+Disallow: /marshal
+Disallow: /api/
+Disallow: /c/
+Disallow: /checkin
+Disallow: /join/
+Disallow: /certificates
+Allow: /
