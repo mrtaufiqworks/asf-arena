@@ -32,7 +32,7 @@ final class SecurityTest extends TestCase
 
     private function request(string $method, string $uri, array $post = [], array $headers = []): Request
     {
-        $server = ['REQUEST_METHOD' => $method, 'REQUEST_URI' => $uri, 'HTTP_HOST' => 'test.fiestav1.my', 'REMOTE_ADDR' => '203.0.113.7', 'HTTPS' => 'on'];
+        $server = ['REQUEST_METHOD' => $method, 'REQUEST_URI' => $uri, 'HTTP_HOST' => 'test.example.com', 'REMOTE_ADDR' => '203.0.113.7', 'HTTPS' => 'on'];
         foreach ($headers as $k => $v) {
             $server['HTTP_' . strtoupper(str_replace('-', '_', $k))] = $v;
         }
@@ -45,9 +45,9 @@ final class SecurityTest extends TestCase
         $u = F::user('captain');
         F::actingAs($u);
         $_SESSION['csrf'] = str_repeat('a', 64);
-        $res = $this->kernel()->handle($this->request('POST', '/account', ['display_name' => 'X'], ['Origin' => 'https://test.fiestav1.my']));
+        $res = $this->kernel()->handle($this->request('POST', '/account', ['display_name' => 'X'], ['Origin' => 'https://test.example.com']));
         $this->assertSame(419, $res->status, 'missing CSRF token rejected');
-        $res = $this->kernel()->handle($this->request('POST', '/account', ['_csrf' => str_repeat('b', 64)], ['Origin' => 'https://test.fiestav1.my']));
+        $res = $this->kernel()->handle($this->request('POST', '/account', ['_csrf' => str_repeat('b', 64)], ['Origin' => 'https://test.example.com']));
         $this->assertSame(419, $res->status, 'wrong CSRF token rejected');
     }
 
@@ -236,7 +236,7 @@ final class SecurityTest extends TestCase
         F::actingAs($adm);
         unset($_SESSION['stepup_at']);
         $_SESSION['csrf'] = str_repeat('c', 64);
-        $res = $this->kernel()->handle($this->request('POST', '/admin/users', ['_csrf' => str_repeat('c', 64), 'role' => 'marshal', 'name' => 'X Y', 'email' => 'm@example.test'], ['Origin' => 'https://test.fiestav1.my']));
+        $res = $this->kernel()->handle($this->request('POST', '/admin/users', ['_csrf' => str_repeat('c', 64), 'role' => 'marshal', 'name' => 'X Y', 'email' => 'm@example.test'], ['Origin' => 'https://test.example.com']));
         $this->assertSame(303, $res->status);
         $this->assertContains('/account/step-up', $res->headers['Location'] ?? '');
     }

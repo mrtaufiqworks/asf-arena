@@ -3,7 +3,7 @@
 The application is server-rendered; JSON endpoints exist for live data, the Marshal console, check-in and notifications. The complete route list with guards is in `API_ROUTES.md`.
 
 ## Conventions
-* Base URL: the site origin (e.g. `https://fiestav1.my`). Same-origin only; no CORS.
+* Base URL: the site origin (e.g. `https://example.com`). Same-origin only; no CORS.
 * Authentication: session cookie (`asf_sid`). State-changing calls require header `X-CSRF-Token: <token from <meta name="csrf-token">>` and `Content-Type: application/json`.
 * Errors: `{"ok": false, "error": "<translated message>", "code": "<rule.key>"}` with HTTP 4xx; validation errors: `422` + `{"fields": {"field": ["message"]}}`; step-up needed: `403` + `"code": "step_up"`.
 * Times are UTC; `*_ms` values are epoch milliseconds from the server clock.

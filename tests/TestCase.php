@@ -32,7 +32,7 @@ abstract class TestCase
     {
         @mkdir($dir, 0700, true);
         foreach ([
-            'APP_ENV' => 'testing', 'APP_URL' => 'https://test.fiestav1.my', 'VAULT_DRIVER' => 'local', 'DOCUMENT_DRIVER' => 'local',
+            'APP_ENV' => 'testing', 'APP_URL' => 'https://test.example.com', 'VAULT_DRIVER' => 'local', 'DOCUMENT_DRIVER' => 'local',
             'MAIL_DRIVER' => 'memory', 'STORAGE_PATH' => $dir . '/storage', 'PUBLIC_PATH' => $dir . '/public',
             'KEYRING_PATH' => $dir . '/keyring.json', 'SESSION_SECURE' => '0', 'TESTING_DB_GUARD' => 'asftest',
         ] as $k => $v) {

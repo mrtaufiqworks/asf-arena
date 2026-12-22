@@ -156,7 +156,7 @@ final class ConcurrencyTest extends TestCase
         $t0 = microtime(true);
         $n = 200;
         for ($i = 0; $i < $n; $i++) {
-            $res = $k->handle(new Request(['REQUEST_METHOD' => 'GET', 'REQUEST_URI' => '/api/public/live', 'HTTP_HOST' => 'test.fiestav1.my', 'REMOTE_ADDR' => '198.51.100.' . ($i % 200 + 1)], [], [], [], []));
+            $res = $k->handle(new Request(['REQUEST_METHOD' => 'GET', 'REQUEST_URI' => '/api/public/live', 'HTTP_HOST' => 'test.example.com', 'REMOTE_ADDR' => '198.51.100.' . ($i % 200 + 1)], [], [], [], []));
             $this->assertSame(200, $res->status);
         }
         $ms = (microtime(true) - $t0) * 1000 / $n;

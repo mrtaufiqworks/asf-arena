@@ -18,7 +18,7 @@ Items below were **not** explicitly confirmed by the organisers, or the sources 
 | AS-12 | Session lifetime | 30 min idle, 12 h absolute; re-authentication for sensitive actions valid 5 min | Not specified | `.env` | No |
 | AS-13 | Upload limits | Documents/images 5 MB (G07); protest video 50 MB | Video size not specified | `.env VIDEO_MAX_MB` | No |
 | AS-14 | Visual theme | Navy #0B1F3A + gold #C8A24A, light/dark | The ASF 2027 poster (X03) was not provided | System → Branding (logo, banner, colours) | No |
-| AS-15 | Domain layout | Production at `fiestav1.my` (Susulan H06); Testing at `testing.fiestav1.my` (assumed) | Testing host not specified | `.env APP_URL` | No |
+| AS-15 | Domain layout | Production at `example.com` (Susulan H06); Testing at `testing.example.com` (assumed) | Testing host not specified | `.env APP_URL` | No |
 | AS-16 | Blacklist duration | Fixed period chosen per case (no default lifetime) | Susulan E04 | Discipline → Blacklist | No |
 | AS-17 | Schedule buffer between matches on a field | 10 min (auto-scheduler only; manual scheduling not restricted) | P07 says no minimum rest for teams; field turnover still needed | Rules: `schedule_buffer_minutes` | No |
 | AS-18 | Certificates timing | Generated and published when an Admin enables them for an edition | Q08 "bila admin dah set" | Awards → Certificates | No |

@@ -1,6 +1,6 @@
 # ASF ARENA — Deployment Guide (Namecheap shared hosting / cPanel)
 
-Domain: **fiestav1.my** (Production). Suggested Testing host: **testing.fiestav1.my** (assumption AS-15). Time zone for display: Asia/Kuala_Lumpur (the server and database store UTC).
+Domain: **example.com** (Production). Suggested Testing host: **testing.example.com** (assumption AS-15). Time zone for display: Asia/Kuala_Lumpur (the server and database store UTC).
 
 > This guide has not yet been executed on the actual Namecheap account. Follow it on **Testing first**, then repeat for Production. Keep a copy of every secret in a password manager.
 
@@ -19,7 +19,7 @@ Domain: **fiestav1.my** (Production). Suggested Testing host: **testing.fiestav1
 │   └── storage/keys/keyring.json   ← chmod 600 (created by keygen)
 └── public_html/              ← contents of public/  (index.php, .htaccess, assets/, media/, manifest, service-worker.js, robots.txt)
 ```
-For Testing use `/home/CPUSER/asf_arena_testing/` and the sub-domain document root (e.g. `/home/CPUSER/testing.fiestav1.my/`). `public/index.php` finds the application automatically when it is in `../asf_arena`; otherwise set `ASF_APP_ROOT` (cPanel → *Environment Variables* is not available on all plans — instead edit the `$appRoot` line at the top of `index.php`).
+For Testing use `/home/CPUSER/asf_arena_testing/` and the sub-domain document root (e.g. `/home/CPUSER/testing.example.com/`). `public/index.php` finds the application automatically when it is in `../asf_arena`; otherwise set `ASF_APP_ROOT` (cPanel → *Environment Variables* is not available on all plans — instead edit the `$appRoot` line at the top of `index.php`).
 
 ## 2. Upload
 1. cPanel → *File Manager* → upload `ASF_ARENA_COMPLETE_SYSTEM.zip` to `/home/CPUSER/` and extract.
@@ -42,19 +42,19 @@ cd ~/asf_arena
 php scripts/keygen.php            # creates storage/keys/keyring.json (0600) — BACK IT UP OFFLINE NOW
 php scripts/keygen.php --vapid    # optional: Web Push keys; copy the printed lines into .env
 php scripts/migrate.php           # creates tables, seeds permissions
-php scripts/bootstrap-admin.php --name="NAMA PENUH" --email=admin@fiestav1.my
+php scripts/bootstrap-admin.php --name="NAMA PENUH" --email=admin@example.com
 ```
 If *Terminal* is disabled on the plan, ask Namecheap support to enable SSH, or run the same commands through temporary cron jobs (one at a time) and delete them afterwards.
 
 4. Open the printed one-time link (valid 30 minutes) → set password → sign in → enrol MFA with an authenticator app → store the recovery codes safely.
 
 ## 5. HTTPS
-* cPanel → *SSL/TLS Status* → run AutoSSL for `fiestav1.my`, `www.fiestav1.my` (and `testing.fiestav1.my`).
+* cPanel → *SSL/TLS Status* → run AutoSSL for `example.com`, `www.example.com` (and `testing.example.com`).
 * The `.htaccess` redirects HTTP → HTTPS. After confirming every page loads over HTTPS, keep `HSTS_ENABLED=1` in Production.
 
 ## 6. E-mail
-* cPanel → *Email Accounts*: create `no-reply@fiestav1.my`.
-* Use the SMTP host/port shown in *Connect Devices* (usually `mail.fiestav1.my`, port 465 SSL) in `.env`.
+* cPanel → *Email Accounts*: create `no-reply@example.com`.
+* Use the SMTP host/port shown in *Connect Devices* (usually `mail.example.com`, port 465 SSL) in `.env`.
 * Add SPF/DKIM (cPanel → *Email Deliverability*) so verification e-mails are not marked as spam.
 * Test: *Admin → Users → create Marshal* sends an invitation e-mail.
 
@@ -62,7 +62,7 @@ If *Terminal* is disabled on the plan, ask Namecheap support to enable SSH, or r
 1. Sign in to a dedicated Google account for ASF (enable **2-Step Verification**).
 2. <https://console.cloud.google.com> → new project "ASF ARENA" → *APIs & Services → Library*: enable **Google Sheets API** and **Google Drive API**.
 3. *OAuth consent screen*: User type External, app name "ASF ARENA", add the ASF Google account as a test user (publishing to production is optional; refresh tokens of apps in "Testing" status can expire after 7 days — publish the app to avoid this).
-4. *Credentials → Create OAuth client ID → Web application*. Authorised redirect URI: `https://fiestav1.my/admin/system/google/callback` (Testing: `https://testing.fiestav1.my/admin/system/google/callback`).
+4. *Credentials → Create OAuth client ID → Web application*. Authorised redirect URI: `https://example.com/admin/system/google/callback` (Testing: `https://testing.example.com/admin/system/google/callback`).
 5. Put the client ID/secret into `.env` (`GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET`, `GOOGLE_AUTH_MODE=oauth`).
 6. Sign in as Super Admin → *System → Connect Google account* → approve with the ASF Google account. The refresh token is stored encrypted in `storage/keys/`.
 7. Run `php scripts/google-setup.php` → it creates the vault spreadsheet and the documents folder **owned by that account** and prints two IDs. Put them in `.env` (`GOOGLE_SHEETS_VAULT_ID`, `GOOGLE_DRIVE_FOLDER_ID`), then run `php scripts/google-setup.php` again to create the tabs and `php scripts/google-setup.php --check` to verify.

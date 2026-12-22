@@ -25,7 +25,7 @@ final class Mailer
         if ($driver !== 'smtp' && Config::isProduction()) {
             throw new \RuntimeException('Non-SMTP mail driver is not permitted in production');
         }
-        $from = (string)Env::get('MAIL_FROM', 'no-reply@fiestav1.my');
+        $from = (string)Env::get('MAIL_FROM', 'no-reply@example.com');
         $fromName = (string)Env::get('MAIL_FROM_NAME', 'ASF ARENA');
         $msg = self::build($from, $fromName, $to, $subject, $text, $html);
         if ($driver === 'memory') {
@@ -49,7 +49,7 @@ final class Mailer
             'From: =?UTF-8?B?' . base64_encode($fromName) . '?= <' . $from . '>',
             'To: <' . $to . '>',
             'Subject: =?UTF-8?B?' . base64_encode($subject) . '?=',
-            'Message-ID: <' . bin2hex(random_bytes(16)) . '@' . (substr(strrchr($from, '@') ?: '@fiestav1.my', 1)) . '>',
+            'Message-ID: <' . bin2hex(random_bytes(16)) . '@' . (substr(strrchr($from, '@') ?: '@example.com', 1)) . '>',
             'MIME-Version: 1.0',
             'Auto-Submitted: auto-generated',
         ];
