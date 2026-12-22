@@ -8,6 +8,16 @@ Football tournament management system, installable as a PWA.
 
 ASF ARENA runs an alumni football tournament end to end: captains register teams and players, admins verify eligibility and payments, marshals record matches on their phones, and the public follows live scores and standings. It is bilingual (Malay and English).
 
+## Screenshots
+
+**Public home page with fixtures and live standings**
+
+![ASF ARENA home page](docs/screenshots/home.jpg)
+
+| Match list | Captain portal |
+|---|---|
+| ![Match list with filters](docs/screenshots/matches.jpg) | ![Captain dashboard](docs/screenshots/captain-dashboard.jpg) |
+
 ## Features
 
 - Captain portal: team and squad registration, payments, attendance, reports
